@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ: ô tìm kiếm, thẻ sản phẩm, tiêu đề mục trang chủ)
+**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ ý tưởng 1–5: ô tìm kiếm, thẻ sản phẩm, tiêu đề mục, nút Xem thêm, khung bài viết)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -155,6 +155,13 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+### 01/12/2026 – Làm thêm ý tưởng 4, 5 (người dùng yêu cầu) – ✅ XONG
+- Thêm vào cuối CSS bổ sung (2.870 → 3.489 ký tự, không sửa dòng cũ), khối `Giao diện mới – ý tưởng 4, 5 (01/12/2026)`:
+  4. Nút "Xem thêm" trang chủ (`a.btn_xemthems` – chỉ nút này): nền cam `#f15a29`, bo tròn 20px, rê chuột đậm hơn.
+  5. Khung "Bài viết mới nhất" trang chủ (`.blog_homes .post-item .col-inner`): viền cam 4px phía trên + bóng nhẹ.
+- Kiểm tra trang chủ công khai: có cả khối 1-2-3 và 4-5, nút và khung bài viết hiện đúng màu.
+- **Muốn bỏ:** xoá khối 4-5 ở cuối CSS bổ sung. Kiểu A/B/C trang chủ mới: người dùng thấy không phù hợp → không làm.
+
 ### 01/12/2026 – Đổi giao diện nhỏ: ý tưởng 1, 2, 3 (người dùng chốt từ ảnh ý tưởng) – ✅ XONG
 - Làm ảnh ý tưởng "Trước – Sau" (5 ý tưởng nhỏ + 3 kiểu trang chủ mới A/B/C) trong `y-tuong-giao-dien_01-12-2026/` (thư mục dự án, không nằm trong kho). Người dùng chọn **1, 2, 3**; ý tưởng 4, 5 và kiểu A/B/C **không làm** (không phù hợp).
 - Đã **thêm vào cuối** *Giao diện → Tuỳ biến → CSS bổ sung* (không sửa dòng cũ; dài 1.810 → 2.870 ký tự), khối có tiêu đề `Giao diện mới – ý tưởng 1, 2, 3 (01/12/2026)`:
