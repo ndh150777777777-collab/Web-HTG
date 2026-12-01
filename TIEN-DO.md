@@ -156,7 +156,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 ### 01/12/2026 – Thu nhỏ cụm nút Messenger/Zalo/Gọi góc phải trên điện thoại (người dùng yêu cầu) – ✅ XONG
-- Kiểm tra cụm nút `#button-contact-vr` (mã gắn thẳng vào giao diện, không phải plugin): Zalo → `zalo.me/0869353979` (tab mới) ✅; Gọi → `tel:0869353979` ✅; Messenger → `facebook.com/hoathanggroup` mở **cùng tab** (khách rời web, không mở khung chat) – đề xuất đổi `m.me/hoathanggroup` + tab mới, **chờ người dùng xác nhận trang FB**. Người dùng: hình biểu tượng giữ nguyên.
+- Kiểm tra cụm nút `#button-contact-vr` (mã gắn thẳng vào giao diện, không phải plugin): Zalo → `zalo.me/0869353979` (tab mới) ✅; Gọi → `tel:0869353979` ✅; Messenger → `facebook.com/hoathanggroup` mở **cùng tab** (khách rời web, không mở khung chat) – người dùng xác nhận đúng trang FB công ty và **quyết giữ nguyên** (không đổi sang m.me / tab mới). Người dùng: hình biểu tượng giữ nguyên.
 - Thêm vào cuối CSS bổ sung (5.929 → 6.464 ký tự), khối `Nút Messenger/Zalo/Gọi góc phải – trên điện thoại (01/12/2026)`, chỉ `@media (max-width: 849px)`: thu nhỏ cụm còn 3/4 (90×255 → 68×191), vòng sáng không chặn ngón tay (chỉ biểu tượng giữa bấm được).
 - Kiểm tra công khai: máy tính giữ nguyên 90×255, 3 nút bấm trúng link; điện thoại 68×191, 3 nút bấm trúng link, chạm vào vòng sáng xuyên xuống nội dung; chữ trang 8584 / tên SP trang chủ không còn bị che nhiều.
 
