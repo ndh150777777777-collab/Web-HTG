@@ -93,7 +93,7 @@ Người dùng là **nhân viên làm web, mới bắt đầu, không phải l�
 |---|---|
 | `hoathang-tong-quan` | Chỉ đường đầu phiên: danh sách dự án 6.1 → 6.8 (đối chiếu số mục với CLAUDE.md), skill cho từng dự án, nơi lưu tiến độ. Quy tắc chỉ ghi ở CLAUDE.md – skill không chép lại |
 | `hoathang-oem` | Cập nhật / kiểm tra mã OEM, tạo Bảng mã OEM, lỗi dữ liệu đã biết, mẹo kỹ thuật |
-| `hoathang-seo-noi-dung` | Sửa SEO Rank Math, thêm trang sản phẩm theo bài mẫu, 8 hạng mục sửa nội dung |
+| `hoathang-seo-noi-dung` | Sửa SEO Rank Math, thêm trang sản phẩm theo bài mẫu, 7 hạng mục sửa nội dung |
 | `hoathang-tim-ma-oem` | Làm ô tìm kiếm tra được mã OEM gõ liền không gạch (ô ẩn ACF + Ivory Search), điền lại ô ẩn khi có sản phẩm mới / sửa bảng OEM |
 | `hoathang-sua-web-them-san-pham` | (đồng bộ từ claude.ai) Quy trình A/B/C sửa web, thêm sản phẩm, cập nhật OEM hàng loạt |
 
@@ -120,8 +120,8 @@ Dự án không có code để build hay chạy thử. Mọi thay đổi trên h
 
 ## 5. Thông tin đã chốt (không tự ý đổi)
 - **Ngày thành lập công ty: 04/04/2024** (theo giấy ĐKKD; thay cho ngày 23/01/2024).
-- Địa chỉ cũ **"Q. Hai Bà Trưng"** phải thay bằng địa chỉ hiện tại; nếu chưa có thì **hỏi người dùng**.
-- **Cần người dùng điền thêm**: địa chỉ hiện tại, số hotline, giờ làm việc đúng.
+- **Địa chỉ đúng: 17B2+3 KĐT Đầm Trấu, Hai Bà Trưng, Hà Nội** (người dùng xác nhận 01/12/2026) – **không thay** (kể cả trên ảnh banner trang chủ).
+- **Cần người dùng điền thêm**: số hotline, giờ làm việc đúng.
 
 ---
 
@@ -142,7 +142,7 @@ Dự án không có code để build hay chạy thử. Mọi thay đổi trên h
 - Người dùng đã quyết: **không tạo bảng chỉ 1 mã**; 55 trang thiếu bảng để nguyên tới khi có nguồn mã mới; bỏ qua VFe34 (ID 4554), 6225 Lux SA, mã kit `_JT` / `_K1` / `_K2`; 7797 Xpander để nguyên tới khi có mã đúng.
 
 ### 6.3. Sửa nội dung web
-- 8 hạng mục (làm lần lượt, xong ghi "ĐÃ XONG" trong `TIEN-DO.md` mục 6.5): nhãn "BÁN CHẠY NHẤT", giờ hotline 24/7, ngày thành lập, bài Automechanika 2022, điểm tự chấm 4.8/5, đuôi `utm_source=chatgpt.com`, trang thiếu giá bán, địa chỉ cũ "Q. Hai Bà Trưng".
+- 7 hạng mục (làm lần lượt, xong ghi "ĐÃ XONG" trong `TIEN-DO.md` mục 6.5): nhãn "BÁN CHẠY NHẤT", giờ hotline 24/7, ngày thành lập, bài Automechanika 2022, điểm tự chấm 4.8/5, đuôi `utm_source=chatgpt.com`, trang thiếu giá bán. (Hạng mục "địa chỉ Q. Hai Bà Trưng" đã bỏ 01/12/2026 – địa chỉ đúng, xem mục 5.)
 - **Link partsouq.com trong mô tả SP: giữ nguyên** (người dùng quyết).
 - Dòng `[rt_reading_time] phút đọc` đang ẩn bằng CSS cuối *Giao diện → Tuỳ biến → CSS bổ sung* (`#readTime, span:has(> #readTime) { display: none !important; }`); muốn hiện lại thì xoá 2 dòng đó.
 - Khung sao kk Star Ratings do theme Flatsome tự gọi – công tắc "tắt" từng bài không ẩn được.
