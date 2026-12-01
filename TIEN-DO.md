@@ -155,6 +155,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+### 01/12/2026 – Kiểm tra giao diện trên điện thoại + làm ảnh ý tưởng mục 3, 4, 5 (CHỈ XEM, chưa sửa web) – 🔍 chờ người dùng duyệt
+- Điện thoại (khung 390px, trang chủ + trang 8584): thẻ sản phẩm, vạch cam tiêu đề, nút "Xem thêm", khung bài viết hiện tốt, không bị cuộn ngang.
+- **Lỗi có từ trước:** ô tìm kiếm trên điện thoại rộng 360px trong chỗ 338px → mất cạnh phải (viền cam mới làm dễ thấy hơn). Đã thử sửa bằng CSS `@media (max-width: 849px)` cho `.header-bottom` + `.is-form-id-2644` → ô vừa khung (cách 2 bên 10px). Chờ duyệt.
+- Ảnh "Trước – Sau" trong `y-tuong-giao-dien_01-12-2026/`: `6b_Muc-2_...` (ô tìm kiếm điện thoại), `7_Muc-3_...` (ô "Đặt hàng nhanh" dưới menu – cần thêm nội dung vào cột `.col_bn1` trang chủ, không chỉ CSS), `8_Muc-4_...` (2 ô Asahi/Azumi ra giữa, to hơn – khung trượt Flickity), `9_Muc-5_...` (hiện đủ 8 bài thành 2 hàng thay khoảng trắng – 4 bài có ảnh đang khuất trong dải trượt `.blog_homes`, gồm bài Automechanika 2022 thuộc 8 hạng mục 6.5).
+
 ### 01/12/2026 – Làm thêm ý tưởng 4, 5 (người dùng yêu cầu) – ✅ XONG
 - Thêm vào cuối CSS bổ sung (2.870 → 3.489 ký tự, không sửa dòng cũ), khối `Giao diện mới – ý tưởng 4, 5 (01/12/2026)`:
   4. Nút "Xem thêm" trang chủ (`a.btn_xemthems` – chỉ nút này): nền cam `#f15a29`, bo tròn 20px, rê chuột đậm hơn.
