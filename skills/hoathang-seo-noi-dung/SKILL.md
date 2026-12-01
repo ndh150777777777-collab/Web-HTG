@@ -1,6 +1,6 @@
 ---
 name: hoathang-seo-noi-dung
-description: Dùng khi sửa SEO (Rank Math) cho trang/bài hoathang.vn, viết lại SEO trang sản phẩm (VD AFT-U520), thêm/cập nhật trang sản phẩm phụ tùng theo bài mẫu (mẫu lọc gió điều hòa ID 8584), hoặc làm danh sách 8 hạng mục sửa nội dung (nhãn BÁN CHẠY NHẤT, hotline 24/7, ngày thành lập, Automechanika 2022, điểm 4.8/5, utm_source=chatgpt.com, trang thiếu giá, địa chỉ Q. Hai Bà Trưng).
+description: Dùng khi sửa SEO (Rank Math) cho trang/bài hoathang.vn, viết lại SEO trang sản phẩm (VD AFT-U520), thêm/cập nhật trang sản phẩm phụ tùng theo bài mẫu (mẫu lọc gió điều hòa ID 8584), hoặc làm danh sách 7 hạng mục sửa nội dung (nhãn BÁN CHẠY NHẤT, hotline 24/7, ngày thành lập, Automechanika 2022, điểm 4.8/5, utm_source=chatgpt.com, trang thiếu giá).
 ---
 
 # SEO & nội dung – hoathang.vn
@@ -26,7 +26,7 @@ description: Dùng khi sửa SEO (Rank Math) cho trang/bài hoathang.vn, viết 
 5. **Giá để trống**; ảnh người dùng tự chèn. Tạo trang dạng **bản nháp** để người dùng xem rồi tự xuất bản.
 6. Xong: đặt Rank Math, điền ô ẩn `oem_khong_gach` (skill `hoathang-tim-ma-oem`); sau khi xuất bản thử ô tìm kiếm.
 
-## Danh sách 8 hạng mục sửa nội dung (`CLAUDE.md` 6.3; xong ghi "ĐÃ XONG" trong `TIEN-DO.md` mục 6.5)
+## Danh sách 7 hạng mục sửa nội dung (`CLAUDE.md` 6.3; xong ghi "ĐÃ XONG" trong `TIEN-DO.md` mục 6.5)
 1. Nhãn "BÁN CHẠY NHẤT"
 2. Giờ hotline 24/7
 3. Ngày thành lập → **04/04/2024** (đã chốt)
@@ -34,6 +34,7 @@ description: Dùng khi sửa SEO (Rank Math) cho trang/bài hoathang.vn, viết 
 5. Điểm tự chấm 4.8/5
 6. Đuôi `utm_source=chatgpt.com` trong liên kết
 7. Trang thiếu giá bán
-8. Địa chỉ cũ "Q. Hai Bà Trưng" → địa chỉ hiện tại (hỏi người dùng)
+
+> Hạng mục "địa chỉ Q. Hai Bà Trưng" đã **bỏ 01/12/2026**: địa chỉ "17B2+3 KĐT Đầm Trấu, Hai Bà Trưng, Hà Nội" là đúng, không thay (`CLAUDE.md` mục 5).
 
 Trước khi sửa mỗi hạng mục: tìm và đếm số trang bị ảnh hưởng, báo người dùng, chờ duyệt. Link partsouq.com trong mô tả sản phẩm **giữ nguyên**.
