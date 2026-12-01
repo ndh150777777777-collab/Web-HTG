@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ ý tưởng 1–5: ô tìm kiếm, thẻ sản phẩm, tiêu đề mục, nút Xem thêm, khung bài viết)
+**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ: ý tưởng 1–5 + mục 2, 4, 5 – ô tìm kiếm điện thoại, ô hãng ra giữa, bài viết 2 hàng)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -155,6 +155,15 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+### 01/12/2026 – Làm mục 2, 4, 5 (người dùng duyệt ảnh; BỎ mục 3 "Đặt hàng nhanh") – ✅ XONG
+- Thêm vào cuối CSS bổ sung (3.489 → 5.929 ký tự, không sửa dòng cũ), khối `Giao diện mới – mục 2, 4, 5 (01/12/2026)`:
+  2. Điện thoại (`@media max-width 849px`): ô tìm kiếm `.header-bottom .is-form-id-2644` rộng 100% → vừa khung (10–348/358px), hết mất cạnh phải.
+  4. Khối hãng `.danh_mucns`: viền cam, tên hãng cam (mọi màn hình); máy tính (`min-width 850px`): 2 ô 380px ra giữa, ẩn nút trượt.
+  5. Máy tính: `.blog_homes` hiện đủ 8 bài thành 2 hàng (4 bài có ảnh trước đây bị khuất), hết khoảng trắng. Điện thoại giữ kiểu trượt cũ.
+  - Có luật cho cả lúc khung trượt Flickity đã bật và chưa bật (`:not(.flickity-enabled)`).
+- Kiểm tra trang công khai: máy tính – 2 ô hãng chính giữa (534–914, 944–1324 trong khung 348–1511), bài viết 2 hàng; điện thoại (khung 390px, trang chủ + 8584) – ô tìm kiếm vừa khung, không cuộn ngang. Có đủ 3 khối CSS 1-2-3, 4-5, 2-4-5.
+- **Muốn bỏ:** xoá khối "mục 2, 4, 5" ở cuối CSS bổ sung. Bài Automechanika 2022 (thuộc 8 hạng mục 6.5) nay hiện ở trang chủ.
+
 ### 01/12/2026 – Kiểm tra giao diện trên điện thoại + làm ảnh ý tưởng mục 3, 4, 5 (CHỈ XEM, chưa sửa web) – 🔍 chờ người dùng duyệt
 - Điện thoại (khung 390px, trang chủ + trang 8584): thẻ sản phẩm, vạch cam tiêu đề, nút "Xem thêm", khung bài viết hiện tốt, không bị cuộn ngang.
 - **Lỗi có từ trước:** ô tìm kiếm trên điện thoại rộng 360px trong chỗ 338px → mất cạnh phải (viền cam mới làm dễ thấy hơn). Đã thử sửa bằng CSS `@media (max-width: 849px)` cho `.header-bottom` + `.is-form-id-2644` → ô vừa khung (cách 2 bên 10px). Chờ duyệt.
