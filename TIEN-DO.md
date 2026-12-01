@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 27/11/2026
+**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ: ô tìm kiếm, thẻ sản phẩm, tiêu đề mục trang chủ)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -30,6 +30,7 @@
 
 ## Việc còn treo / chờ quyết định
 - **61 sản phẩm có mã OEM lỗi Excel** (hiện dạng `4,05E+09`) – cần lấy lại mã đúng. VD ID: 5883, 5877, 5658, 5655, 4657, 4396, 4395, 4394.
+- **Banner thứ 2 trang chủ (ảnh) còn địa chỉ cũ "Hai Bà Trưng"** (phát hiện 01/12/2026) – cần địa chỉ mới + làm lại ảnh banner.
 - **55 sản phẩm còn chưa có bảng OEM** – tra lại 16/11 (cả mã Asahi lẫn mã OEM): **không có mã mới** → người dùng quyết **để nguyên**, chỉ làm lại khi có nguồn mã mới. Kết quả: `du-lieu-oem/Tra_lai_55_trang_chua_co_bang_16-11-2026.csv`.
 - Khi thêm sản phẩm mới / sửa bảng OEM: phải **điền lại ô ẩn `oem_khong_gach`** (skill `hoathang-tim-ma-oem`).
 - Lọc gió điều hòa: dò 75 mã trong `Book1.xlsx` trên web để kiểm tra.
@@ -154,6 +155,16 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+### 01/12/2026 – Đổi giao diện nhỏ: ý tưởng 1, 2, 3 (người dùng chốt từ ảnh ý tưởng) – ✅ XONG
+- Làm ảnh ý tưởng "Trước – Sau" (5 ý tưởng nhỏ + 3 kiểu trang chủ mới A/B/C) trong `y-tuong-giao-dien_01-12-2026/` (thư mục dự án, không nằm trong kho). Người dùng chọn **1, 2, 3**; ý tưởng 4, 5 và kiểu A/B/C **không làm** (không phù hợp).
+- Đã **thêm vào cuối** *Giao diện → Tuỳ biến → CSS bổ sung* (không sửa dòng cũ; dài 1.810 → 2.870 ký tự), khối có tiêu đề `Giao diện mới – ý tưởng 1, 2, 3 (01/12/2026)`:
+  1. Ô tìm kiếm (`.is-form-id-2644 input.is-search-input`): viền cam `#f15a29`, bo tròn, cao 46px.
+  2. Thẻ sản phẩm (`.product-small`): khung trắng bo góc + bóng, nhô lên khi rê chuột, tên SP đậm màu `#222` – áp dụng **cả web** (trang chủ, sản phẩm liên quan…).
+  3. Vạch cam bên trái 3 tiêu đề mục trang chủ (`.box_tthangs > h2`).
+- Bản CSS cũ sao lưu: `y-tuong-giao-dien_01-12-2026/CSS_bo_sung_truoc_khi_sua_01-12-2026.css` (khớp 1.810 ký tự). **Muốn bỏ:** xoá cả khối mới ở cuối CSS bổ sung.
+- Kiểm tra: trang chủ công khai có cả CSS cũ lẫn mới, 3 thay đổi hiện đúng; trang sản phẩm 8584 thẻ SP không vỡ; gõ `1748479` vào ô tìm kiếm vẫn ra gợi ý.
+- Phát hiện thêm: **banner thứ 2 trang chủ (ảnh) vẫn ghi địa chỉ cũ "Hai Bà Trưng"** – cần làm lại ảnh (thuộc 8 hạng mục 6.5).
+
 ### 27/11/2026 – Thêm mã `NiBK PN0436TK` vào 10 trang má phanh sau (1927, 2263–2271) – ✅ XONG
 - Người dùng quyết thêm (trước đó tạm bỏ qua). Điền vào ô trống của bảng OEM; kiểm tra 10/10: lưu đúng, mô tả ngắn giữ nguyên, web hiện mã, ô ẩn `oem_khong_gach` có `PN0436TK`. Còn treo từ đợt tra lại toàn bộ: chỉ trang 3820 (Camry `35330-0W090`) tạm bỏ qua.
 
