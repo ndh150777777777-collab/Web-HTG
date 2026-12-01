@@ -30,7 +30,6 @@
 
 ## Việc còn treo / chờ quyết định
 - **61 sản phẩm có mã OEM lỗi Excel** (hiện dạng `4,05E+09`) – cần lấy lại mã đúng. VD ID: 5883, 5877, 5658, 5655, 4657, 4396, 4395, 4394.
-- **Banner thứ 2 trang chủ (ảnh) còn địa chỉ cũ "Hai Bà Trưng"** (phát hiện 01/12/2026) – cần địa chỉ mới + làm lại ảnh banner.
 - **55 sản phẩm còn chưa có bảng OEM** – tra lại 16/11 (cả mã Asahi lẫn mã OEM): **không có mã mới** → người dùng quyết **để nguyên**, chỉ làm lại khi có nguồn mã mới. Kết quả: `du-lieu-oem/Tra_lai_55_trang_chua_co_bang_16-11-2026.csv`.
 - Khi thêm sản phẩm mới / sửa bảng OEM: phải **điền lại ô ẩn `oem_khong_gach`** (skill `hoathang-tim-ma-oem`).
 - Lọc gió điều hòa: dò 75 mã trong `Book1.xlsx` trên web để kiểm tra.
@@ -189,7 +188,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
   3. Vạch cam bên trái 3 tiêu đề mục trang chủ (`.box_tthangs > h2`).
 - Bản CSS cũ sao lưu: `y-tuong-giao-dien_01-12-2026/CSS_bo_sung_truoc_khi_sua_01-12-2026.css` (khớp 1.810 ký tự). **Muốn bỏ:** xoá cả khối mới ở cuối CSS bổ sung.
 - Kiểm tra: trang chủ công khai có cả CSS cũ lẫn mới, 3 thay đổi hiện đúng; trang sản phẩm 8584 thẻ SP không vỡ; gõ `1748479` vào ô tìm kiếm vẫn ra gợi ý.
-- Phát hiện thêm: **banner thứ 2 trang chủ (ảnh) vẫn ghi địa chỉ cũ "Hai Bà Trưng"** – cần làm lại ảnh (thuộc 8 hạng mục 6.5).
+- Phát hiện thêm: banner thứ 2 trang chủ (ảnh) ghi địa chỉ "17B2+3 KĐT Đầm Trấu, Hai Bà Trưng, Hà Nội" → **người dùng xác nhận 01/12/2026: địa chỉ này ĐÚNG, giữ nguyên banner.**
 
 ### 27/11/2026 – Thêm mã `NiBK PN0436TK` vào 10 trang má phanh sau (1927, 2263–2271) – ✅ XONG
 - Người dùng quyết thêm (trước đó tạm bỏ qua). Điền vào ô trống của bảng OEM; kiểm tra 10/10: lưu đúng, mô tả ngắn giữ nguyên, web hiện mã, ô ẩn `oem_khong_gach` có `PN0436TK`. Còn treo từ đợt tra lại toàn bộ: chỉ trang 3820 (Camry `35330-0W090`) tạm bỏ qua.
