@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 07/12/2026 (tra lại mã OEM toàn bộ 1.500 SP – thêm 49 mã vào 12 trang)
+**Cập nhật lần cuối:** 07/12/2026 (đổi từ khoá Rank Math 55 SP lọc: bỏ dòng xe, chỉ giữ tên loại lọc)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -49,6 +49,7 @@
 - **17/11/2026 (chiều) – PHÁT HIỆN LỖI ĐO:** lần chạy trước chấm từ khoá cũ lúc trang vừa tải (bị trừ 5 điểm Content AI) còn từ khoá mới sau khi phân tích lại (không bị trừ) → từ khoá mới được cộng oan 5 điểm. Đo lại: 8384 báo 80→85 thực tế 85=85; 6459 báo 81→84 thực tế 86→84; 6486 báo 84→87 thực tế 89→87. Ước tính ~96/108 trang đã lưu thật ra giảm ~2 điểm. **Cách đo đúng:** đặt từ khoá bằng `wp.data.dispatch('rank-math').updateKeywords(kw)` rồi `rankMathEditor.refresh('keyword')` 2 lần (chờ 3,5 giây + 3 giây) cho CẢ từ khoá cũ và mới, rồi mới so. Lưu ý: từ khoá có năm dạng `2019-2022` bị Rank Math không nhận trong tiêu đề → điểm ~34.
 - **Người dùng quyết 17/11:** (1) chấm lại công bằng 108 trang đã lưu (chỉ đọc) → xuất CSV trang bị giảm → duyệt → đặt lại từ khoá cũ (từ khoá cũ còn trong localStorage `seo_job_16_11`, trường `oldkw`); (2) chạy tiếp SP còn lại bằng cách đo mới, chỉ lưu khi bằng/cao hơn. **Tạm dừng theo yêu cầu người dùng:** chạy mới 24 SP (1 lưu bằng điểm – 5926, 2 đã có sẵn, 21 giữ nguyên vì thấp hơn); chấm lại mới 2/108 (6385 bằng, 6459 giảm), kết quả trong localStorage `seo_recheck_17_11`. File: `du-lieu-seo/SEO_doi_tu_khoa_ket_qua_lan2_17-11-2026.csv` (còn 375 dòng "Chưa làm").
 - **17/11/2026 (tối) – KẾT THÚC đổi từ khoá:** chấm lại công bằng 60 trang đã lưu → 55 giảm (~2 điểm), 5 bằng, 0 tăng; chạy mới 24 SP → 0 tăng. **Người dùng quyết: đổi từ khoá chỉ làm giảm điểm → DỪNG, KHÔNG chạy 375 SP còn lại; khôi phục từ khoá cũ.** Đã khôi phục **104 trang** (55 giảm + 49 chưa chấm) bằng REST updateMeta (từ khoá cũ + điểm cũ), đọc lại 104/104 OK. Giữ từ khoá mới 5 trang bằng điểm: 5926, 6385, 6481, 6857, 8384. File: `du-lieu-seo/SEO_khoi_phuc_tu_khoa_ket_qua_17-11-2026.csv`. **Bài học:** đổi từ khoá chính riêng không tăng điểm Rank Math (mất điểm mật độ từ khoá); muốn lên điểm phải sửa nội dung (mục lục, ảnh/video, độ dài bài).
+- **07/12/2026:** người dùng yêu cầu từ khoá chính các SP lọc chỉ còn tên loại lọc, không kèm dòng xe – xem nhật ký 07/12. Quy tắc: tiêu đề "Lọc xăng…" → `Lọc xăng`; "Lọc nhiên liệu…" → `Lọc nhiên liệu`.
 - **Trạng thái:** việc đổi từ khoá ĐÃ DỪNG. Hướng tiếp (chờ người dùng chọn): thêm mục lục / ảnh / viết dài hơn cho 183 SP ít nội dung, 26 trang/bài cần chọn từ khoá.
 
 ### 6.2. Viết lại SEO trang sản phẩm mã AFT-U520
@@ -155,6 +156,14 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 07/12/2026 – Đổi từ khoá Rank Math 55 SP lọc: bỏ dòng xe
+- Quét 973 SP thuộc 5 nhóm lọc (filter-sys 78–82): 55 SP có từ khoá kèm dòng xe/mã Asahi (hoặc chỉ tên xe: ID 8526 `Territory`, 7712 `RX5`). 918 SP còn lại đã đúng, không đụng.
+- Từ khoá mới: Lọc gió điều hòa 19, Lọc gió động cơ 16, Lọc dầu 7, Lọc dầu giấy 4, Lọc dầu hộp số AT 2, và nhóm lọc nhiên liệu 7 SP theo tiêu đề (3 SP tiêu đề "Lọc xăng" → `Lọc xăng`: 8387, 8091, 8075; 4 SP tiêu đề "Lọc nhiên liệu" → `Lọc nhiên liệu`: 8384, 8365, 8362, 8325).
+- Cách làm: REST `/wp-json/rankmath/v1/updateMeta` (không sửa nội dung bài). Đọc lại 55/55 đúng. Cột điểm trong danh sách chưa tính lại (0 SP đổi) – điểm sẽ cập nhật khi mở sửa trang; bài học 17/11: có thể giảm ~2 điểm.
+- 2 từ khoá cũ bị cụt chữ ("Lọc dầ" ID 6389, "Lọc gió điều hòa than hoạt tín" ID 6521) → đặt `Lọc dầu` / `Lọc gió điều hòa`.
+- File ghi từ khoá cũ để khôi phục: `du-lieu-seo/Doi_tu_khoa_bo_dong_xe_07-12-2026.csv`.
+- Còn lại: 146 SP lọc nhiên liệu + 25 SP lọc dầu hộp số AT đang để trống từ khoá (chờ người dùng quyết có đặt không).
 ### 07/12/2026 – Cập nhật mã OEM: tra lại TOÀN BỘ 1.500 SP – ✅ XONG (12 trang, 49 mã)
 - Tra azfilter.jp (992 SP lọc) và sbparts.jp (508 SP phanh), so từng ô bảng trên web thật (chạy khô) → `du-lieu-oem/Cap_nhat_OEM_toan_bo_07-12-2026_chay_kho.csv` (67 dòng: A 13, C 4, D 50). 1.433 trang đủ mã.
 - Người dùng duyệt: thêm cho 12 trang (2257, 3128, 4386, 4390, 4391, 4392, 4393, 4394, 6170, 6751, 6755, 6756), **bỏ qua 3826**, đồng ý thêm `PN0578TK` cho 3128. Điền ô trống dòng cuối trước (3128, 4391), hết ô thì thêm dòng đúng số cột (2/4/8).
