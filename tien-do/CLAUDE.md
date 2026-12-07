@@ -135,6 +135,7 @@ Dự án không có code để build hay chạy thử. Mọi thay đổi trên h
 - **Lưu từ khoá + điểm:** REST `/wp-json/rankmath/v1/updateMeta` (không cần lưu nội dung qua TinyMCE). Chấm trong iframe: chờ `rankMathEditor` sẵn sàng, không chờ `onload` (tài nguyên phụ treo).
 - Từ khoá có năm dạng `2019-2022` bị Rank Math không nhận trong tiêu đề (điểm ~34).
 - **Bài học 17/11/2026:** đổi từ khoá chính riêng cho từng trang **không tăng điểm** (mất điểm mật độ từ khoá) – người dùng đã quyết dừng. Muốn lên điểm phải sửa nội dung (mục lục, ảnh/video, độ dài bài).
+- **Từ khoá chính sản phẩm lọc / phanh chỉ ghi tên loại hàng, KHÔNG kèm dòng xe hay mã** (người dùng chốt 07/12/2026): `Lọc gió điều hòa`, `Lọc gió động cơ`, `Lọc dầu`, `Lọc dầu giấy`, `Lọc dầu hộp số AT`, `Má phanh trước`, `Má phanh sau`, `Guốc phanh sau`. Riêng lọc nhiên liệu theo **tiêu đề**: tiêu đề "Lọc xăng…" → `Lọc xăng`; tiêu đề "Lọc nhiên liệu…" → `Lọc nhiên liệu`. Áp cho cả sản phẩm mới (đã sửa 77 SP cũ + điền 172 SP trống). Đặt bằng REST `rankmath/v1/updateMeta`; lấy nonce mới trước khi chạy hàng loạt (nonce cũ báo 403).
 
 ### 6.2. Mã OEM và Bảng mã OEM
 - Luật chính: `.claude/rules/oem-rules.md` (nguồn tra, bảng 2/4/8/11 cột, ô ẩn).
