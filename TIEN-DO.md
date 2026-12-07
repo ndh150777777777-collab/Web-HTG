@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 01/12/2026 (đổi giao diện nhỏ: ý tưởng 1–5 + mục 2, 4, 5 – ô tìm kiếm điện thoại, ô hãng ra giữa, bài viết 2 hàng)
+**Cập nhật lần cuối:** 07/12/2026 (tra lại mã OEM toàn bộ 1.500 SP – thêm 49 mã vào 12 trang)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -11,7 +11,7 @@
 | 6.1 | Sửa SEO trang/bài dưới 85 điểm Rank Math | ⏸ Dừng đổi từ khoá | 17/11: đổi từ khoá chỉ làm giảm điểm → dừng; đã khôi phục từ khoá cũ 104 trang (giữ 5 trang bằng điểm). Hướng tiếp: sửa nội dung để tăng điểm |
 | 6.2 | Viết lại SEO trang AFT-U520 (lọc dầu hộp số AT Territory 1.5) | ⏳ Chưa bắt đầu | |
 | 6.3 | Thêm "Bảng mã OEM" vào trang sản phẩm | 🔄 Đang làm | 15/11: 6 trang; 16/11: thêm 12 trang. Còn 55 trang chưa có bảng (ít/không có dữ liệu) |
-| 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
+| 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
 | 6.7 | Thêm sản phẩm mới | ✅ Xong 16 trang | Đã xuất bản 16 trang (8577–8617); làm tiếp khi người dùng gửi sản phẩm mới |
@@ -83,6 +83,7 @@
 - **20/11/2026 – tra lại TOÀN BỘ 1.498 SP với azfilter/sbparts** (người dùng yêu cầu "cập nhật các mã mới"): 1.430 trang đủ mã, 54 nguồn không có dữ liệu. Người dùng duyệt → **thêm 11 mã vào 11 trang**: SOUEAST SE003122 cho 10 trang AB-K1157 (2271, 2270, 2269, 2268, 2267, 2266, 2265, 2264, 2263, 1927) + NiBK PN1322/E cho 4657 Camry. Lưu đúng, web hiện mã, ô ẩn OK, tìm kiếm OK. Bỏ qua 4554, 6225 (treo cũ), 3820 (mã kit `_JT`). File `du-lieu-oem/Ma_OEM_moi_azfilter_sbparts_chay_kho_20-11-2026.csv`. **Cách tra lại nhanh:** lấy mã gốc từ tiêu đề / dòng "Mã OEM" bảng thông số / ô đầu Bảng mã OEM; chuyển dữ liệu giữa tab bằng `BroadcastChannel` (localStorage tab wp-admin gần đầy).
 - **25/11/2026:** trang Hilux AS-J2335 (ID 1221) bảng OEM lẫn 14 mã của J1012 → đã xoá (người dùng duyệt), ô ẩn OK. Đã đổi mã gốc 04495-0K090 → 04495-0K010 (18 chỗ, người dùng cho mã).
 - **27/11/2026 – tra lại TOÀN BỘ 1.500 SP với azfilter (992 SP) / sbparts (508 SP)** (người dùng yêu cầu "cập nhật mã OEM của tất cả sản phẩm"): 1.293 trang đủ mã; **người dùng duyệt nhóm A + B** → **thêm 96 mã vào 96 trang** (hầu hết mã NiBK PNxxxx/E; 5 trang 4335–4339 thêm lại mã gốc 26300-02xxx; VAG, GM, Ford, Chery…) và **tạo Bảng mã OEM cho 8 trang** (3163–3167 lọc xăng Azumi 13 mã, 7801/7804/7805 Hilux 6 mã). Kiểm tra 104/104: lưu đúng, mô tả ngắn giữ nguyên, web hiện đủ mã; điền lại ô ẩn (95 SP đổi), tệp tìm kiếm nhanh có mã mới. **Tạm bỏ qua theo người dùng:** mã `NiBK PN0436TK` (10 trang, nghi mã kit), trang 3820 (Camry `35330-0W090`, treo cũ mã kit). Không làm: 5598, 5874 (đã đủ mã trong bảng nhỏ), 4554, 6225 (quyết cũ), 68 trang nguồn không có dữ liệu. File: `du-lieu-oem/Cap_nhat_OEM_toan_bo_27-11-2026_chay_kho.csv`.
+- **07/12/2026 – tra lại TOÀN BỘ 1.500 SP với azfilter (992) / sbparts (508)** (người dùng yêu cầu "cập nhật mã OEM"): 1.433 trang đủ mã, 50 nguồn không có dữ liệu, 4 bỏ qua theo quyết định cũ (4554, 6225, 3820, 7797). Người dùng duyệt → **thêm 49 mã vào 12 trang**: 2257 (NiBK PN0415/E), 3128 (NiBK PN0578/E + PN0578TK – người dùng cho thêm), 4386/4390/4391/4392/4393/4394 AFO-J932 (mỗi trang 7 mã CHANGAN/SUZUKI/TOYOTA), 6170 (FORD LX6Z-19N619-CA), 6751/6755/6756 AFC-J5408 (MAZDA D09VV9030A). **Bỏ qua 3826 Altis** (người dùng quyết: mã 35330-0W050 lấy từ nhóm 30140-12021, lệch dòng "Mã OEM" 35330-0W080). Không thêm 3473 Grand i10 (mã D1313M ra nhầm SP Chrysler). Kiểm tra 12/12: lưu đúng, mô tả ngắn giữ nguyên, web hiện mã, mọi dòng bảng đúng số ô; ô ẩn chỉ thêm mã mới vào cuối (phần cũ giữ nguyên); Ivory Search ra đúng trang. File: `du-lieu-oem/Cap_nhat_OEM_toan_bo_07-12-2026_chay_kho.csv`. **Cách tra lần này:** tải SP qua REST công khai, tra nguồn bằng Python trên máy (không qua trình duyệt); thử lần lượt mã trong tên → dòng "Mã OEM" bảng thông số → mã trong Bảng mã OEM, chỉ nhận SP nguồn chứa đúng mã tra và khớp ≥50% mã trên trang.
 - **Còn treo:** guốc phanh AS-J1265 (Xpander EPB), AS-J9012 (Celerio) chưa có trang; AS-C554, AS-K2286 không có trên sbparts; mã 18268, 18488 nghi là đĩa phanh; vài trang má phanh có dòng mã nghi sai (xem `du-lieu-oem/tien-do-oem.md`).
 - **Trạng thái:** sẽ tiếp tục.
 
@@ -154,6 +155,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+### 07/12/2026 – Cập nhật mã OEM: tra lại TOÀN BỘ 1.500 SP – ✅ XONG (12 trang, 49 mã)
+- Tra azfilter.jp (992 SP lọc) và sbparts.jp (508 SP phanh), so từng ô bảng trên web thật (chạy khô) → `du-lieu-oem/Cap_nhat_OEM_toan_bo_07-12-2026_chay_kho.csv` (67 dòng: A 13, C 4, D 50). 1.433 trang đủ mã.
+- Người dùng duyệt: thêm cho 12 trang (2257, 3128, 4386, 4390, 4391, 4392, 4393, 4394, 6170, 6751, 6755, 6756), **bỏ qua 3826**, đồng ý thêm `PN0578TK` cho 3128. Điền ô trống dòng cuối trước (3128, 4391), hết ô thì thêm dòng đúng số cột (2/4/8).
+- Kiểm tra 12/12: nội dung lưu = bản dự kiến, mô tả ngắn giữ nguyên, trang công khai hiện đủ mã; ô ẩn `oem_khong_gach` thêm 82 mã (dạng không gạch + có gạch), phần cũ giữ nguyên; Ivory Search form 2644: gõ `PN0415E`, `PN0578TK`, `DMQ001-1000`, `16510M68K20000`, `LX6Z19N619CA`, `D09VV9030A` đều ra đúng trang.
+- Còn lại: 50 trang nguồn không có dữ liệu (nhóm D trong CSV); 3826 để nguyên; treo cũ 4554, 6225, 3820, 7797.
+
 ### 01/12/2026 – Thu nhỏ cụm nút Messenger/Zalo/Gọi góc phải trên điện thoại (người dùng yêu cầu) – ✅ XONG
 - Kiểm tra cụm nút `#button-contact-vr` (mã gắn thẳng vào giao diện, không phải plugin): Zalo → `zalo.me/0869353979` (tab mới) ✅; Gọi → `tel:0869353979` ✅; Messenger → `facebook.com/hoathanggroup` mở **cùng tab** (khách rời web, không mở khung chat) – người dùng xác nhận đúng trang FB công ty và **quyết giữ nguyên** (không đổi sang m.me / tab mới). Người dùng: hình biểu tượng giữ nguyên.
 - Thêm vào cuối CSS bổ sung (5.929 → 6.464 ký tự), khối `Nút Messenger/Zalo/Gọi góc phải – trên điện thoại (01/12/2026)`, chỉ `@media (max-width: 849px)`: thu nhỏ cụm còn 3/4 (90×255 → 68×191), vòng sáng không chặn ngón tay (chỉ biểu tượng giữa bấm được).

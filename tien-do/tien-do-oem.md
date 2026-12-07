@@ -39,6 +39,7 @@
 $L
 $L
 $L
+- 07/12/2026 – **Tra lại TOÀN BỘ 1.500 SP (azfilter 992 + sbparts 508):** 1.433 đủ mã; thêm 49 mã vào 12 trang (2257, 3128, 4386, 4390–4394, 6170, 6751, 6755, 6756), kiểm tra 12/12 OK, ô ẩn + tìm kiếm OK. Bỏ qua 3826 (người dùng quyết); 3473 không thêm (nguồn ra nhầm SP); 50 trang nguồn không có dữ liệu. File `Cap_nhat_OEM_toan_bo_07-12-2026_chay_kho.csv`. Chi tiết: `plugin-hoathang/TIEN-DO.md`.
 - 27/11/2026 – **Tra lại TOÀN BỘ 1.500 SP (azfilter 992 + sbparts 508):** thêm 96 mã vào 96 trang (nhóm A) + tạo Bảng mã OEM cho 8 trang (3163–3167, 7801, 7804, 7805); kiểm tra 104/104 OK, ô ẩn OK. Trang 3820 tạm bỏ qua (`NiBK PN0436TK` đã thêm vào 10 trang cùng ngày theo người dùng); không làm 5598, 5874, 4554, 6225; 68 trang nguồn không có dữ liệu. File `Cap_nhat_OEM_toan_bo_27-11-2026_chay_kho.csv`. Chi tiết: `plugin-hoathang/TIEN-DO.md`.
 - 15/11/2026 – Tạo tệp tiến độ và lệnh tắt `cap-nhat-oem.bat`.
 - 15/11/2026 – **Đợt 6 guốc phanh – chạy khô xong, người dùng đã duyệt.**
