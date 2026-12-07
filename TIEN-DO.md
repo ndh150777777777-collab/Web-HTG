@@ -157,6 +157,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 07/12/2026 (đợt 2) – Từ khoá còn sót dòng xe: 22 SP
+- Người dùng báo "vẫn thấy sót vài mã". Quét lại 1.500 SP: còn 22 SP – 1 SP lọc xăng ngoài 5 nhóm lọc (ID 8074 → `Lọc xăng`) + 21 SP má phanh / guốc phanh (`Má phanh trước` 10, `Má phanh sau` 10, `Guốc phanh sau` 1).
+- Lưu bằng REST `rankmath/v1/updateMeta`; lần đầu bị 403 vì nonce hết hạn → lấy nonce mới rồi chạy lại. Quét lại toàn bộ 1.500 SP: 22/22 đúng, không còn từ khoá nào có "dùng cho", dấu phẩy, số hay mã Asahi.
+- File: `du-lieu-seo/Doi_tu_khoa_bo_dong_xe_dot2_07-12-2026.csv`.
+- Còn lại: vài từ khoá gõ sai/cụt (`Má phánh sau`, `Má phanh trướ`, `Má phanh trước sau`) và 171 SP lọc để trống từ khoá – chờ người dùng quyết.
+
 ### 07/12/2026 – Đổi từ khoá Rank Math 55 SP lọc: bỏ dòng xe
 - Quét 973 SP thuộc 5 nhóm lọc (filter-sys 78–82): 55 SP có từ khoá kèm dòng xe/mã Asahi (hoặc chỉ tên xe: ID 8526 `Territory`, 7712 `RX5`). 918 SP còn lại đã đúng, không đụng.
 - Từ khoá mới: Lọc gió điều hòa 19, Lọc gió động cơ 16, Lọc dầu 7, Lọc dầu giấy 4, Lọc dầu hộp số AT 2, và nhóm lọc nhiên liệu 7 SP theo tiêu đề (3 SP tiêu đề "Lọc xăng" → `Lọc xăng`: 8387, 8091, 8075; 4 SP tiêu đề "Lọc nhiên liệu" → `Lọc nhiên liệu`: 8384, 8365, 8362, 8325).
