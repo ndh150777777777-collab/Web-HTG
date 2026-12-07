@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 07/12/2026 (đổi từ khoá Rank Math 55 SP lọc: bỏ dòng xe, chỉ giữ tên loại lọc)
+**Cập nhật lần cuối:** 07/12/2026 (từ khoá Rank Math: bỏ dòng xe 77 SP, điền 172 SP trống, sửa 2 lỗi gõ)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -156,6 +156,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 07/12/2026 (đợt 3) – Điền từ khoá cho SP lọc đang trống + sửa 2 từ khoá gõ sai
+- Người dùng bảo "điền nốt": điền từ khoá cho 172 SP lọc đang trống, chọn theo tiêu đề: `Lọc xăng` 111, `Lọc nhiên liệu` 35, `Lọc dầu hộp số AT` 25 (gồm 4 SP tiêu đề "Lọc dầu số AT": 7707, 7703, 7698, 7694), `Lọc gió điều hòa` 1 (ID 5989). Sửa 2 từ khoá gõ sai: 7656 `Má phánh sau` → `Má phanh sau`, 2798 `Má phanh trướ` → `Má phanh trước`.
+- ID 3925 (`Má phanh trước sau`, xe tải Fuso) để nguyên vì đúng tiêu đề.
+- Quét lại 1.500 SP: 174/174 đúng, 0 SP lọc còn trống từ khoá, 0 từ khoá có "dùng cho"/dấu phẩy/số.
+- File: `du-lieu-seo/Dien_tu_khoa_trong_va_sua_loi_07-12-2026.csv`. Chưa tính lại điểm Rank Math (mở sửa từng trang mới cập nhật); bài học 17/11: có thể giảm ~2 điểm.
 
 ### 07/12/2026 (đợt 2) – Từ khoá còn sót dòng xe: 22 SP
 - Người dùng báo "vẫn thấy sót vài mã". Quét lại 1.500 SP: còn 22 SP – 1 SP lọc xăng ngoài 5 nhóm lọc (ID 8074 → `Lọc xăng`) + 21 SP má phanh / guốc phanh (`Má phanh trước` 10, `Má phanh sau` 10, `Guốc phanh sau` 1).
