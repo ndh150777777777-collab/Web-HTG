@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 07/12/2026 (từ khoá Rank Math: bỏ dòng xe 77 SP, điền 172 SP trống, sửa 2 lỗi gõ)
+**Cập nhật lần cuối:** 08/12/2026 (từ khoá Rank Math: sửa nốt 32 SP chữ hoa / trống; còn nhóm Lưới lọc xăng, than hoạt tính chưa động)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -156,6 +156,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 08/12/2026 – Từ khoá Rank Math: sửa nốt 32 SP còn lệch quy tắc 07/12
+- Quét 1.500 SP: 150 SP có từ khoá khác quy tắc. Người dùng duyệt: **bỏ qua nhóm "Lưới lọc xăng"** (10 SP), sửa phần còn lại.
+- **Đã sửa 32 SP** (REST `rankmath/v1/updateMeta`, đọc lại 32/32 đúng): 23 SP sai chữ hoa / thiếu "AT" (VD `Lọc Gió Động Cơ` 4, `Lọc Gió Điều Hòa` 4, `Lọc Xăng` 7, `Lọc dầu hộp số` → `Lọc dầu hộp số AT` 3…) + 9 SP trống có tiêu đề rõ loại hàng (ID 7734, 7691, 7690, 7685, 7684, 7683, 7678, 7673, 2539).
+- **Còn lại, chưa động (chờ người dùng quyết):** Lưới lọc xăng 10 SP; `Lọc gió điều hòa than hoạt tính` 98 SP; 8 SP trống tên chung "Má Phanh / Bố Thắng trước" (ID 2214–2216, 2218, 2221, 3122…, không biết trước hay sau); ID 4294 `Guốc phanh`; ID 3925 `Má phanh trước sau`.
 
 ### 07/12/2026 (đợt 3) – Điền từ khoá cho SP lọc đang trống + sửa 2 từ khoá gõ sai
 - Người dùng bảo "điền nốt": điền từ khoá cho 172 SP lọc đang trống, chọn theo tiêu đề: `Lọc xăng` 111, `Lọc nhiên liệu` 35, `Lọc dầu hộp số AT` 25 (gồm 4 SP tiêu đề "Lọc dầu số AT": 7707, 7703, 7698, 7694), `Lọc gió điều hòa` 1 (ID 5989). Sửa 2 từ khoá gõ sai: 7656 `Má phánh sau` → `Má phanh sau`, 2798 `Má phanh trướ` → `Má phanh trước`.
