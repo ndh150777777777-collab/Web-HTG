@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 09/12/2026 (thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, chờ quyết RX5/năm + ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -14,7 +14,7 @@
 | 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
-| 6.7 | Thêm sản phẩm mới | ✅ Xong 17 trang | Đã xuất bản 16 trang (8577–8617); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
+| 6.7 | Thêm sản phẩm mới | ✅ Xong 17 trang + 1 bản nháp | Đã xuất bản 16 trang (8577–8617); 09/12: bản nháp ID 8655 Lọc gió điều hòa MG HS, RX5 AFC-C8012 (chờ quyết RX5/năm, ảnh, xuất bản); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
 | 6.8 | Làm gợi ý tìm kiếm nhanh hơn | ✅ Xong | 23/11: BẬT cho mọi khách – gợi ý 1–8 ms (snippet WPCode 8623, tắt = như cũ). Trước đó: chậm do câu lệnh tìm kiếm (WordPress rỗng 0,25 s). Đã thêm 24.945 mã có gạch vào ô ẩn (1.484 SP), form 2644 chỉ tìm Product (tên + mô tả ngắn + ô ẩn) → 1,6–3,2 s (dùng khi Enter / "Xem tất cả") |
 
 ## Mã OEM theo nhóm hàng
@@ -141,6 +141,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 - **22/11/2026:** thêm **ID 8620** Lọc nhiên liệu Ranger 2005-2010 | Asahi AFF-U1158 | 1770A172 – người dùng chọn OEM chính 1770A172 (cùng trang Triton 8347; Pajero Sport 8342 dùng 1770A053). azfilter FC21158 xác nhận Ford Ranger 2.5/3.0 Diesel (WL-T, WLAA, MD30DITC) 2002–2011. Chép nguyên 8347, đổi xe/năm/động cơ, viết lại 3 câu Mitsubishi, sửa alt ảnh; slug `loc-nhien-lieu-ranger-2005-2010` (có năm như các trang lọc nhiên liệu cũ); ảnh chung 8345; Rank Math `Lọc nhiên liệu,Ranger`; ô ẩn OK. ✅ **Đã xuất bản** (người dùng), gõ `1770A172` / `AFFU1158` / `WE0113ZA5A` ra trang.
 - **Cách làm "cùng mã Asahi, khác dòng xe" (người dùng chốt 19/11):** chép nguyên trang đã có, chỉ thay dòng xe/năm, dùng chung ảnh; vẫn tra azfilter xác nhận xe trước.
 - **09/12/2026:** thêm **ID 8653** Lọc gió động cơ Focus 2015-2019 | Asahi AFA-U755 | AV61-9601-AD (azfilter ↔ AZUMI A51457, 22 mã, hình trụ 206/153/70 mm). Bố cục mẫu 8595 viết lại cho dạng trụ tròn; Rank Math `Lọc gió động cơ`; ô ẩn OK. ✅ Đã xuất bản (người dùng), có ảnh, tìm kiếm đạt. Chi tiết: nhật ký 09/12.
+- **09/12/2026:** thêm bản nháp **ID 8655** Lọc gió điều hòa MG HS, RX5 | Asahi AFC-C8012 | 10354972 (azfilter ↔ AZUMI AC80046, 207×198×29 mm, 2 mã MG; RX5 không có trong catalogue). Chờ người dùng quyết RX5/năm + ảnh + xuất bản. Chi tiết: nhật ký 09/12.
 - **Trạng thái:** ✅ Xong cả 10 trang 8577, 8584, 8585, 8595, 8600, 8604, 8608, 8609, 8610, 8611 + 6 trang U201 8612–8617 (tất cả đã xuất bản, có ảnh) – tiếp tục khi người dùng gửi sản phẩm mới.
 
 ### 6.8. Làm gợi ý ô tìm kiếm nhanh hơn (20/11/2026) – 🔄 ĐANG LÀM (23/11: web đã cài được plugin)
@@ -157,6 +158,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Thêm bản nháp Lọc gió điều hòa MG HS, RX5 | Asahi AFC-C8012 | 10354972 (ID 8655) – ✅ XONG bản nháp, chờ người dùng quyết RX5/năm + chèn ảnh + xuất bản
+- **Tra azfilter** (10354972 ↔ AZUMI AC80046, Cabin Filter, 207×198×29 mm, mã chéo MG 10354972 + MG 10869026): ứng dụng chỉ ghi **MG (SAIC) HS**; **RX5 không có trong catalogue** (RX5 do người dùng cung cấp). Web trước đó chưa có trang nào cho AFC-C8012 / 10354972 / 10869026.
+- **Trang:** ID **8655**, **bản nháp**, slug `loc-gio-dieu-hoa-dung-cho-xe-mg-hs-rx5`, danh mục 111, giá trống, chưa ảnh. Bố cục chép mẫu 8584, viết đủ câu (không chép 3 chỗ cụt chữ), bỏ mục "loại lọc thường/than hoạt tính" (web chưa có bản AFC-C8012C), **không ghi năm** (người dùng không nêu, azfilter không ghi), câu catalogue chỉ ghi MG HS. Mô tả ngắn (excerpt) = nội dung như mẫu 8584.
+- **Bảng mã OEM:** bảng nhỏ (ASAHI AFC-C8012, MG 10354972) + bảng 8 cột 2 mã MG theo azfilter. Rank Math `Lọc gió điều hòa` + mô tả meta; ô ẩn 4 dạng mã. Đã đọc lại: nội dung khớp 100%, bảng đúng 8 ô/hàng, không còn N/A.
+- **Còn lại:** người dùng quyết có giữ "RX5" trong tên không + có thêm năm không; chèn ảnh + xuất bản; thử ô tìm kiếm `10354972`, `AFCC8012`. Lưu ý: trang 8653 (Focus) đang để mô tả ngắn chỉ gồm phần giới thiệu, khác mẫu 8584/8595 (mô tả ngắn = cả bài) – chờ người dùng quyết có đồng bộ không.
 
 ### 09/12/2026 – Thêm sản phẩm Lọc gió động cơ Focus 2015-2019 | Asahi AFA-U755 | AV61-9601-AD (ID 8653) – ✅ HOÀN THÀNH (người dùng chèn ảnh + xuất bản 09/12)
 - **Làm gì:** người dùng đưa mã AFA-U755, OEM AV61-9601-AD, xe Focus 15-19. Tra azfilter: AV61-9601-AD = **lọc gió động cơ** (Air Supply Sys, ↔ AZUMI A51457, hình trụ: cao 206 / đường kính ngoài 153 / trong 70 mm), ứng dụng có Ford Focus III → khớp. Web chưa có trang nào cho AFA-U755 hay mã OEM này (đã tìm trước khi tạo).
