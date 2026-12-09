@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (đồng bộ mô tả ngắn trang Focus 8653 theo mẫu; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 09/12/2026 (thêm 2 bản nháp lọc gió động cơ AFA-C8013: MG HS ID 8669 + RX5 ID 8670, chờ ảnh + xuất bản; trước đó cùng ngày: đồng bộ mô tả ngắn trang Focus 8653 theo mẫu; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -14,7 +14,7 @@
 | 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
-| 6.7 | Thêm sản phẩm mới | ✅ Xong 21 trang | Đã xuất bản 16 trang (8577–8617); 09/12: ID 8664 (Spark 2008-2015) + 8665 (Matiz 3) lọc gió động cơ AFA-U2209 (đã xuất bản, tìm kiếm đạt); 09/12: ID 8655 Lọc gió điều hòa MG HS AFC-C8012 + ID 8659 trang riêng RX5 (đã xuất bản, thân bài 8655 chỉ còn MG HS, tìm kiếm đạt); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
+| 6.7 | Thêm sản phẩm mới | ✅ Xong 21 trang + 2 bản nháp | Đã xuất bản 16 trang (8577–8617); 09/12: bản nháp ID 8669 (MG HS) + 8670 (RX5) lọc gió động cơ AFA-C8013 (chờ người dùng chèn ảnh + xuất bản); 09/12: ID 8664 (Spark 2008-2015) + 8665 (Matiz 3) lọc gió động cơ AFA-U2209 (đã xuất bản, tìm kiếm đạt); 09/12: ID 8655 Lọc gió điều hòa MG HS AFC-C8012 + ID 8659 trang riêng RX5 (đã xuất bản, thân bài 8655 chỉ còn MG HS, tìm kiếm đạt); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
 | 6.8 | Làm gợi ý tìm kiếm nhanh hơn | ✅ Xong | 23/11: BẬT cho mọi khách – gợi ý 1–8 ms (snippet WPCode 8623, tắt = như cũ). Trước đó: chậm do câu lệnh tìm kiếm (WordPress rỗng 0,25 s). Đã thêm 24.945 mã có gạch vào ô ẩn (1.484 SP), form 2644 chỉ tìm Product (tên + mô tả ngắn + ô ẩn) → 1,6–3,2 s (dùng khi Enter / "Xem tất cả") |
 
 ## Mã OEM theo nhóm hàng
@@ -144,6 +144,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 - **09/12/2026:** thêm bản nháp **ID 8655** Lọc gió điều hòa MG HS, RX5 | Asahi AFC-C8012 | 10354972 (azfilter ↔ AZUMI AC80046, 207×198×29 mm, 2 mã MG; RX5 không có trong catalogue). Người dùng xác nhận RX5 lắp được, không cần năm; chờ chèn ảnh + xuất bản. Chi tiết: nhật ký 09/12.
 - **09/12/2026:** 8655 (MG HS, AFC-C8012) người dùng đã xuất bản; thêm bản nháp **ID 8659** trang riêng RX5 cùng mã AFC-C8012 / 10354972 (chép 8655, đổi xe). Sau đó người dùng xuất bản 8659 và yêu cầu sửa thân bài 8655 chỉ còn MG HS (đã làm). Chi tiết: nhật ký 09/12.
 - **09/12/2026:** thêm 2 bản nháp **ID 8664** (Spark 2008-2015) và **ID 8665** (Matiz 3) Lọc gió động cơ Asahi AFA-U2209 | 96591485 (azfilter ↔ AZUMI A52209, 223×192×27 mm, dạng tấm). Người dùng xác nhận Matiz 3 lắp được, không cần năm; ✅ đã chèn ảnh + xuất bản, tìm kiếm đạt. Chi tiết: nhật ký 09/12.
+- **09/12/2026:** thêm 2 bản nháp **ID 8669** (MG HS) và **ID 8670** (RX5) Lọc gió động cơ Asahi AFA-C8013 | 10349552 (azfilter ↔ AZUMI A82013, 265×201×50 mm, dạng tấm; catalogue ghi MG GS/HS/RX5, Roewe RX5). Chờ người dùng chèn ảnh + xuất bản. Chi tiết: nhật ký 09/12.
 - **Trạng thái:** ✅ Xong cả 10 trang 8577, 8584, 8585, 8595, 8600, 8604, 8608, 8609, 8610, 8611 + 6 trang U201 8612–8617 (tất cả đã xuất bản, có ảnh) – tiếp tục khi người dùng gửi sản phẩm mới.
 
 ### 6.8. Làm gợi ý ô tìm kiếm nhanh hơn (20/11/2026) – 🔄 ĐANG LÀM (23/11: web đã cài được plugin)
@@ -160,6 +161,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Thêm 2 bản nháp Lọc gió động cơ AFA-C8013 | 10349552: MG HS (ID 8669) và RX5 (ID 8670) – ✅ XONG bản nháp, chờ người dùng chèn ảnh + xuất bản
+- **Yêu cầu:** "AFA-C8013 oem 10349552 làm 2 bài cho xe MG HS và xe RX5".
+- **Tra azfilter** (10349552 ↔ AZUMI A82013, Air Supply Sys, **265×201×50 mm** dạng tấm; mã chéo SAIC 10349552 (mã gốc), SAIC 10296746, MG 10645866): ứng dụng **MG GS, MG HS, MG RX5, Roewe RX5** → cả HS và RX5 đều có trong catalogue. azfilter không ghi năm. Web trước đó chưa có AFA-C8013 / 10349552 / 10645866 / 10296746.
+- **Trang:** **ID 8669** MG HS (slug `loc-gio-dong-co-dung-cho-xe-mg-hs`) và **ID 8670** RX5 (slug `loc-gio-dong-co-dung-cho-xe-rx5`); **bản nháp**, danh mục 111, **không ghi năm** (như C8012, người dùng đã chốt không cần năm), giá trống, chưa ảnh. Bố cục mẫu lọc gió động cơ 8595 (dạng tấm), viết đủ câu, mô tả ngắn = nội dung; câu catalogue liệt kê MG GS, MG HS, MG RX5, Roewe RX5. Bảng nhỏ (ASAHI AFA-C8013, SAIC 10349552) + bảng 8 cột 3 mã (SAIC 10349552, SAIC 10296746, MG 10645866). Rank Math `Lọc gió động cơ` + mô tả meta riêng từng trang; ô ẩn `AFAC8013 AFA-C8013 10349552 10296746 10645866`. Đã đọc lại: nội dung + mô tả ngắn khớp 100%, bảng đúng 8 ô/hàng, không N/A.
+- **Còn lại:** người dùng chèn ảnh + xuất bản 2 trang; sau đó thử ô tìm kiếm `10349552`, `AFAC8013`, `10645866`, `10296746`.
 
 ### 09/12/2026 – Đồng bộ mô tả ngắn trang Focus 8653 theo mẫu – ✅ XONG
 - **Người dùng yêu cầu:** "đồng bộ" (trang 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 có mô tả ngắn chỉ 436 ký tự – phần giới thiệu – khác mẫu 8584/8595, nơi mô tả ngắn = cả bài).
