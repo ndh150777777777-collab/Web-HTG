@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 08/12/2026 (từ khoá Rank Math: sửa nốt 32 SP chữ hoa / trống; còn nhóm Lưới lọc xăng, than hoạt tính chưa động)
+**Cập nhật lần cuối:** 09/12/2026 (làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -14,7 +14,7 @@
 | 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
-| 6.7 | Thêm sản phẩm mới | ✅ Xong 16 trang | Đã xuất bản 16 trang (8577–8617); làm tiếp khi người dùng gửi sản phẩm mới |
+| 6.7 | Thêm sản phẩm mới | ✅ Xong 16 trang | Đã xuất bản 16 trang (8577–8617); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
 | 6.8 | Làm gợi ý tìm kiếm nhanh hơn | ✅ Xong | 23/11: BẬT cho mọi khách – gợi ý 1–8 ms (snippet WPCode 8623, tắt = như cũ). Trước đó: chậm do câu lệnh tìm kiếm (WordPress rỗng 0,25 s). Đã thêm 24.945 mã có gạch vào ô ẩn (1.484 SP), form 2644 chỉ tìm Product (tên + mô tả ngắn + ô ẩn) → 1,6–3,2 s (dùng khi Enter / "Xem tất cả") |
 
 ## Mã OEM theo nhóm hàng
@@ -156,6 +156,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Làm sáng + ghép khung Sahi cho 17 ảnh chụp sản phẩm mới (thư mục `tam`) – ✅ XONG bản đầu, chờ người dùng duyệt
+- **Làm gì:** 17 ảnh `tam\DSC08301–08317.JPG` (6000×4000, chụp nền xám) → làm sáng, đổi nền xám thành trắng, ghép vào **khung giống ảnh trên web** (viền cam bo góc, logo Sahi phía trên, 3 nhãn "Giá cả cạnh tranh / Cam kết chính hãng / Đổi trả trong 7 ngày"). Khung lấy từ ảnh K1010 trên web (xoá phần sản phẩm). Người dùng yêu cầu "chỉnh sáng lên tí" giữa chừng → đã tăng sáng.
+- **Kết quả:** `tam\anh-co-khung\DSC083xx_khung.jpg` (1306×1204, đúng cỡ ảnh web). **Ảnh gốc không bị sửa** (Copy-First). Công cụ: `tam\cong-cu-khung\tao_anh.py` (+ `web\K1010.png`), chạy lại bằng `python -X utf8 -I tao_anh.py <ảnh vào> <ảnh ra>`; chỉnh độ sáng ở dòng `GAIN, GAMMA`.
+- **Chưa làm / hạn chế:** chưa tải lên web, chưa gắn vào sản phẩm nào. Ảnh lọc trắng trên nền xám nhạt (06, 15…) hơi chìm; vài ảnh (02, 16…) còn mảnh tấm bạc nhỏ ở mép. Chưa biết mỗi ảnh là mã/sản phẩm nào → chờ người dùng cho biết.
 
 ### 08/12/2026 – Từ khoá Rank Math: sửa nốt 32 SP còn lệch quy tắc 07/12
 - Quét 1.500 SP: 150 SP có từ khoá khác quy tắc. Người dùng duyệt: **bỏ qua nhóm "Lưới lọc xăng"** (10 SP), sửa phần còn lại.
