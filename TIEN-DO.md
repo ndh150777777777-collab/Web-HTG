@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 09/12/2026 (sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -14,7 +14,7 @@
 | 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
-| 6.7 | Thêm sản phẩm mới | ✅ Xong 18 trang + 1 bản nháp | Đã xuất bản 16 trang (8577–8617); 09/12: ID 8655 Lọc gió điều hòa MG HS AFC-C8012 (đã xuất bản) + bản nháp ID 8659 trang riêng RX5 (chờ xuất bản); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
+| 6.7 | Thêm sản phẩm mới | ✅ Xong 19 trang | Đã xuất bản 16 trang (8577–8617); 09/12: ID 8655 Lọc gió điều hòa MG HS AFC-C8012 + ID 8659 trang riêng RX5 (đã xuất bản, thân bài 8655 chỉ còn MG HS, tìm kiếm đạt); 09/12: ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (đã xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
 | 6.8 | Làm gợi ý tìm kiếm nhanh hơn | ✅ Xong | 23/11: BẬT cho mọi khách – gợi ý 1–8 ms (snippet WPCode 8623, tắt = như cũ). Trước đó: chậm do câu lệnh tìm kiếm (WordPress rỗng 0,25 s). Đã thêm 24.945 mã có gạch vào ô ẩn (1.484 SP), form 2644 chỉ tìm Product (tên + mô tả ngắn + ô ẩn) → 1,6–3,2 s (dùng khi Enter / "Xem tất cả") |
 
 ## Mã OEM theo nhóm hàng
@@ -142,7 +142,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 - **Cách làm "cùng mã Asahi, khác dòng xe" (người dùng chốt 19/11):** chép nguyên trang đã có, chỉ thay dòng xe/năm, dùng chung ảnh; vẫn tra azfilter xác nhận xe trước.
 - **09/12/2026:** thêm **ID 8653** Lọc gió động cơ Focus 2015-2019 | Asahi AFA-U755 | AV61-9601-AD (azfilter ↔ AZUMI A51457, 22 mã, hình trụ 206/153/70 mm). Bố cục mẫu 8595 viết lại cho dạng trụ tròn; Rank Math `Lọc gió động cơ`; ô ẩn OK. ✅ Đã xuất bản (người dùng), có ảnh, tìm kiếm đạt. Chi tiết: nhật ký 09/12.
 - **09/12/2026:** thêm bản nháp **ID 8655** Lọc gió điều hòa MG HS, RX5 | Asahi AFC-C8012 | 10354972 (azfilter ↔ AZUMI AC80046, 207×198×29 mm, 2 mã MG; RX5 không có trong catalogue). Người dùng xác nhận RX5 lắp được, không cần năm; chờ chèn ảnh + xuất bản. Chi tiết: nhật ký 09/12.
-- **09/12/2026:** 8655 (MG HS, AFC-C8012) người dùng đã xuất bản; thêm bản nháp **ID 8659** trang riêng RX5 cùng mã AFC-C8012 / 10354972 (chép 8655, đổi xe). Chờ xuất bản + quyết đổi thân bài 8655. Chi tiết: nhật ký 09/12.
+- **09/12/2026:** 8655 (MG HS, AFC-C8012) người dùng đã xuất bản; thêm bản nháp **ID 8659** trang riêng RX5 cùng mã AFC-C8012 / 10354972 (chép 8655, đổi xe). Sau đó người dùng xuất bản 8659 và yêu cầu sửa thân bài 8655 chỉ còn MG HS (đã làm). Chi tiết: nhật ký 09/12.
 - **Trạng thái:** ✅ Xong cả 10 trang 8577, 8584, 8585, 8595, 8600, 8604, 8608, 8609, 8610, 8611 + 6 trang U201 8612–8617 (tất cả đã xuất bản, có ảnh) – tiếp tục khi người dùng gửi sản phẩm mới.
 
 ### 6.8. Làm gợi ý ô tìm kiếm nhanh hơn (20/11/2026) – 🔄 ĐANG LÀM (23/11: web đã cài được plugin)
@@ -159,6 +159,13 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Sửa thân bài 8655 chỉ còn MG HS; 8659 (RX5) đã xuất bản; tìm kiếm đạt – ✅ XONG
+- **Người dùng yêu cầu:** "sửa thân bài" (8655 đang là trang MG HS đã xuất bản, thân bài còn ghi "MG HS, RX5").
+- **Làm gì:** đọc lại bản mới nhất của 8655 (người dùng đã sửa thêm sau lần đọc trước: 6.518 → 6.505 ký tự, mô tả ngắn = nội dung) → thay **9 chỗ** "MG HS, RX5" → "MG HS" trong nội dung và mô tả ngắn (so trước khi lưu, bản lưu = bản cũ chỉ đổi đúng 9 chỗ, độ dài giảm đúng 45 ký tự, 0 chữ RX5 còn lại). Tiêu đề đầu bài "MG HS|" (thiếu dấu cách trước `|` do người dùng sửa) **giữ nguyên**.
+- **Mô tả meta Rank Math của 8655** (do mình đặt trước đó) còn ghi "MG HS, RX5" → đổi thành "…dùng cho xe MG HS, mã OEM 10354972…" (đã kiểm tra trang công khai). Giá trị cũ: `Lọc gió điều hòa Asahi AFC-C8012 dùng cho xe MG HS, RX5, mã OEM 10354972. Kích thước 207 × 198 × 29 mm. Ship COD toàn quốc.`
+- **Trang RX5 ID 8659:** người dùng đã xuất bản (HTTP 200). **Tìm kiếm Ivory (form 2644):** gõ `10354972`, `AFCC8012`, `AFC-C8012` đều ra cả 2 trang (MG HS + RX5).
+- **Còn lại:** không. (Tuỳ chọn: tiêu đề 8655 "MG HS| Asahi" thiếu dấu cách; trang Focus 8653 mô tả ngắn khác mẫu – chờ người dùng quyết.)
 
 ### 09/12/2026 – Tách trang riêng Lọc gió điều hòa RX5 | Asahi AFC-C8012 | 10354972 (ID 8659) – ✅ XONG bản nháp, chờ người dùng xem + xuất bản
 - **Yêu cầu:** người dùng "làm riêng 1 trang về RX5". Trang 8655 người dùng đã tự xuất bản và sửa tiêu đề đầu bài thành "MG HS" (bỏ RX5), thân bài còn ghi "MG HS, RX5".
