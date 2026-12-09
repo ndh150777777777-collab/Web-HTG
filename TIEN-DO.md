@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 09/12/2026 (đồng bộ mô tả ngắn trang Focus 8653 theo mẫu; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -160,6 +160,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Đồng bộ mô tả ngắn trang Focus 8653 theo mẫu – ✅ XONG
+- **Người dùng yêu cầu:** "đồng bộ" (trang 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 có mô tả ngắn chỉ 436 ký tự – phần giới thiệu – khác mẫu 8584/8595, nơi mô tả ngắn = cả bài).
+- **Làm gì:** đọc lại 8653 (đang publish, chưa ai sửa từ lúc tạo), chỉ đặt lại **mô tả ngắn (excerpt) = nội dung bài** (7.752 ký tự). Nội dung bài, tiêu đề, ảnh đại diện (8652) giữ nguyên. Đọc lại: excerpt == content, content không đổi, trang công khai mở bình thường.
+- **Bản cũ của mô tả ngắn** (để khôi phục nếu cần): chỉ gồm 2 đoạn đầu mục "1. Giới thiệu sản phẩm" – đoạn "…là bộ phận thuộc hệ thống nạp khí của động cơ, có nhiệm vụ giữ lại bụi bẩn…" và đoạn "Asahi AFA-U755 là mã sản phẩm của Asahi, còn AV61-9601-AD là mã OEM chính của Ford…".
+- **Còn lại:** không. Từ nay trang mới đều để mô tả ngắn = nội dung (đã làm vậy với 8655, 8659, 8664, 8665).
 
 ### 09/12/2026 – Thêm 2 bản nháp Lọc gió động cơ AFA-U2209 | 96591485: Spark 2008-2015 (ID 8664) và Matiz 3 (ID 8665) – ✅ HOÀN THÀNH (người dùng chèn ảnh + xuất bản 09/12)
 - **Đã xuất bản (09/12, người dùng):** kiểm tra lại – cả 2 trang publish, HTTP 200, có ảnh đại diện (ID 8662, dùng chung) + ảnh trong bài; ô tìm kiếm Ivory (form 2644) gõ `96591485`, `AFAU2209`, `AFA-U2209`, `42390022` đều ra cả Spark lẫn Matiz 3.
