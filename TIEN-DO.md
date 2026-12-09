@@ -159,8 +159,9 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ### 09/12/2026 – Làm sáng + ghép khung Sahi cho 17 ảnh chụp sản phẩm mới (thư mục `tam`) – ✅ XONG bản đầu, chờ người dùng duyệt
 - **Làm gì:** 17 ảnh `tam\DSC08301–08317.JPG` (6000×4000, chụp nền xám) → làm sáng, đổi nền xám thành trắng, ghép vào **khung giống ảnh trên web** (viền cam bo góc, logo Sahi phía trên, 3 nhãn "Giá cả cạnh tranh / Cam kết chính hãng / Đổi trả trong 7 ngày"). Khung lấy từ ảnh K1010 trên web (xoá phần sản phẩm). Người dùng yêu cầu "chỉnh sáng lên tí" giữa chừng → đã tăng sáng.
-- **Kết quả:** `tam\anh-co-khung\DSC083xx_khung.jpg` (1306×1204, đúng cỡ ảnh web). **Ảnh gốc không bị sửa** (Copy-First). Công cụ: `tam\cong-cu-khung\tao_anh.py` (+ `web\K1010.png`), chạy lại bằng `python -X utf8 -I tao_anh.py <ảnh vào> <ảnh ra>`; chỉnh độ sáng ở dòng `GAIN, GAMMA`.
-- **Chưa làm / hạn chế:** chưa tải lên web, chưa gắn vào sản phẩm nào. Ảnh lọc trắng trên nền xám nhạt (06, 15…) hơi chìm; vài ảnh (02, 16…) còn mảnh tấm bạc nhỏ ở mép. Chưa biết mỗi ảnh là mã/sản phẩm nào → chờ người dùng cho biết.
+- **Sửa lần 2 (09/12, người dùng góp ý):** (1) sản phẩm bị cháy sáng → bỏ cách tách nền, làm sáng đều có "vai mềm" (giữ nếp giấy lọc, logo PM2.5…); (2) logo Sahi sai font → đổi khung sang ảnh **u201** (logo nét mảnh + chữ AUTO SPARE PARTS + nhãn có ngôi sao, giống ảnh đang dùng trên web; trước đó lấy nhầm khung K1010 bản đậm). **Bản mới nhất: `tam\anh-co-khung-v2\`** (thư mục `anh-co-khung` là bản cũ, người dùng tự xoá nếu không cần).
+- **Kết quả (bản đầu):** `tam\anh-co-khung\DSC083xx_khung.jpg` (1306×1204, đúng cỡ ảnh web). **Ảnh gốc không bị sửa** (Copy-First). Công cụ: `tam\cong-cu-khung\tao_anh.py` (+ `web\u201.png`), chạy lại bằng `python -X utf8 -I tao_anh.py <ảnh vào> <ảnh ra>`; chỉnh độ sáng ở dòng `GAIN, GAMMA`.
+- **Chưa làm / hạn chế:** chưa tải lên web, chưa gắn vào sản phẩm nào. Ảnh lọc trắng trên nền xám nhạt (06, 15…) hơi chìm; vài ảnh (02, 16…) còn mảnh tấm bạc nhỏ ở mép. Ảnh 04 còn mảng tấm bạc ở mép phải, nền hơi ngả xanh. Chưa biết mỗi ảnh là mã/sản phẩm nào → chờ người dùng cho biết.
 
 ### 08/12/2026 – Từ khoá Rank Math: sửa nốt 32 SP còn lệch quy tắc 07/12
 - Quét 1.500 SP: 150 SP có từ khoá khác quy tắc. Người dùng duyệt: **bỏ qua nhóm "Lưới lọc xăng"** (10 SP), sửa phần còn lại.
