@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 09/12/2026 (thêm bản nháp Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, chờ xem + ảnh + xuất bản; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -14,7 +14,7 @@
 | 6.4 | Cập nhật mã OEM mới nhất | 🔄 Đang làm | 07/12: tra lại TOÀN BỘ 1.500 SP → 1.433 đủ, thêm 49 mã vào 12 trang (bỏ qua 3826 theo người dùng). 27/11: tra lại TOÀN BỘ 1.500 SP, thêm 96 mã vào 96 trang + tạo Bảng mã OEM cho 8 trang (còn treo: PN0436TK, trang 3820 tạm bỏ qua). Trước đó 20/11: thêm 11 mã vào 11 trang |
 | 6.5 | 8 hạng mục sửa nội dung | ⏳ Chưa bắt đầu | |
 | 6.6 | Ô tìm kiếm tra được mã OEM gõ liền không gạch | ✅ Xong phần tìm kiếm | Còn treo: 61 SP mã lỗi Excel |
-| 6.7 | Thêm sản phẩm mới | ✅ Xong 16 trang | Đã xuất bản 16 trang (8577–8617); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
+| 6.7 | Thêm sản phẩm mới | ✅ Xong 16 trang + 1 bản nháp | Đã xuất bản 16 trang (8577–8617); 09/12: bản nháp ID 8653 Lọc gió động cơ Focus 2015-2019 AFA-U755 (chờ ảnh + xuất bản); 09/12: đã làm sáng + ghép khung 17 ảnh sản phẩm mới (`tam\anh-co-khung`), chờ người dùng duyệt và cho biết mã/xe từng ảnh; làm tiếp khi người dùng gửi sản phẩm mới |
 | 6.8 | Làm gợi ý tìm kiếm nhanh hơn | ✅ Xong | 23/11: BẬT cho mọi khách – gợi ý 1–8 ms (snippet WPCode 8623, tắt = như cũ). Trước đó: chậm do câu lệnh tìm kiếm (WordPress rỗng 0,25 s). Đã thêm 24.945 mã có gạch vào ô ẩn (1.484 SP), form 2644 chỉ tìm Product (tên + mô tả ngắn + ô ẩn) → 1,6–3,2 s (dùng khi Enter / "Xem tất cả") |
 
 ## Mã OEM theo nhóm hàng
@@ -140,6 +140,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 - (Trước đó) **20/11/2026 – đã hỏi:** yêu cầu làm AFC-U201 cho 6 xe (Triton 14-25, D-Max/MU-X 1.9 2019+, BT-50 1.9 19-25, Navara 15-23, Outlander 12-25, Lancer 07-15). azfilter AC22201 + vỏ hộp chỉ ghi Transit + Nissan → KHÔNG khớp. Trên web 5 xe đó dùng AFC-J507C (7803A004, 216×200×30), Navara dùng AFC-J212C. Đã đưa hướng A (không làm / làm J507) – B (ghi "lắp tương đương theo kích thước") – C (U201 cho xe Nissan trên vỏ hộp). Người dùng sẽ hỏi lại nguồn rồi quyết. Chưa tạo trang.
 - **22/11/2026:** thêm **ID 8620** Lọc nhiên liệu Ranger 2005-2010 | Asahi AFF-U1158 | 1770A172 – người dùng chọn OEM chính 1770A172 (cùng trang Triton 8347; Pajero Sport 8342 dùng 1770A053). azfilter FC21158 xác nhận Ford Ranger 2.5/3.0 Diesel (WL-T, WLAA, MD30DITC) 2002–2011. Chép nguyên 8347, đổi xe/năm/động cơ, viết lại 3 câu Mitsubishi, sửa alt ảnh; slug `loc-nhien-lieu-ranger-2005-2010` (có năm như các trang lọc nhiên liệu cũ); ảnh chung 8345; Rank Math `Lọc nhiên liệu,Ranger`; ô ẩn OK. ✅ **Đã xuất bản** (người dùng), gõ `1770A172` / `AFFU1158` / `WE0113ZA5A` ra trang.
 - **Cách làm "cùng mã Asahi, khác dòng xe" (người dùng chốt 19/11):** chép nguyên trang đã có, chỉ thay dòng xe/năm, dùng chung ảnh; vẫn tra azfilter xác nhận xe trước.
+- **09/12/2026:** thêm bản nháp **ID 8653** Lọc gió động cơ Focus 2015-2019 | Asahi AFA-U755 | AV61-9601-AD (azfilter ↔ AZUMI A51457, 22 mã, hình trụ 206/153/70 mm). Bố cục mẫu 8595 viết lại cho dạng trụ tròn; Rank Math `Lọc gió động cơ`; ô ẩn OK. Chờ người dùng chèn ảnh + xuất bản. Chi tiết: nhật ký 09/12.
 - **Trạng thái:** ✅ Xong cả 10 trang 8577, 8584, 8585, 8595, 8600, 8604, 8608, 8609, 8610, 8611 + 6 trang U201 8612–8617 (tất cả đã xuất bản, có ảnh) – tiếp tục khi người dùng gửi sản phẩm mới.
 
 ### 6.8. Làm gợi ý ô tìm kiếm nhanh hơn (20/11/2026) – 🔄 ĐANG LÀM (23/11: web đã cài được plugin)
@@ -156,6 +157,14 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 09/12/2026 – Thêm sản phẩm Lọc gió động cơ Focus 2015-2019 | Asahi AFA-U755 | AV61-9601-AD (ID 8653) – ✅ XONG bản nháp, chờ người dùng xem + chèn ảnh + xuất bản
+- **Làm gì:** người dùng đưa mã AFA-U755, OEM AV61-9601-AD, xe Focus 15-19. Tra azfilter: AV61-9601-AD = **lọc gió động cơ** (Air Supply Sys, ↔ AZUMI A51457, hình trụ: cao 206 / đường kính ngoài 153 / trong 70 mm), ứng dụng có Ford Focus III → khớp. Web chưa có trang nào cho AFA-U755 hay mã OEM này (đã tìm trước khi tạo).
+- **Trang tạo:** ID **8653**, **bản nháp**, slug `loc-gio-dong-co-dung-cho-xe-focus`, danh mục 111 (như Seltos 8595), giá để trống, **chưa có ảnh**. Bố cục chép từ mẫu lọc gió động cơ 8595, viết lại theo dạng trụ tròn (không chép "dạng tấm"), viết đủ câu (không có chỗ cụt chữ).
+- **Bảng mã OEM:** bảng nhỏ (ASAHI AFA-U755, FORD AV61-9601-AD) + bảng 8 cột, **22 mã theo azfilter** (FORD 14 mã gồm AV61-9601-AD đứng đầu, MAZDA 4, VOLVO 4), 7 hàng đều 8 ô.
+- **Rank Math:** từ khoá `Lọc gió động cơ` + mô tả meta (đã đọc lại, lưu đúng). **Ô ẩn `oem_khong_gach`:** 30 dạng mã (có gạch + không gạch), đã đọc lại khớp.
+- **Kiểm tra:** nội dung + mô tả ngắn đọc lại khớp 100% với bản đã gửi.
+- **Còn lại / cần người dùng quyết:** (1) xem bản nháp, tự chèn ảnh + xuất bản; (2) kích thước 206 / 153 / 70 mm là của nhóm mã AV61-9601-AD theo azfilter (Azumi A51457), chưa phải số đo riêng của Asahi AFA-U755 – trang có câu cảnh báo như trang Seltos; muốn bỏ kích thước thì báo; (3) năm 2015-2019 do người dùng cung cấp, azfilter không ghi năm; (4) sau khi xuất bản: thử gõ `AV619601AD` và `AFAU755` ở ô tìm kiếm.
 
 ### 09/12/2026 – Làm sáng + ghép khung Sahi cho 17 ảnh chụp sản phẩm mới (thư mục `tam`) – ✅ XONG bản đầu, chờ người dùng duyệt
 - **Làm gì:** 17 ảnh `tam\DSC08301–08317.JPG` (6000×4000, chụp nền xám) → làm sáng, đổi nền xám thành trắng, ghép vào **khung giống ảnh trên web** (viền cam bo góc, logo Sahi phía trên, 3 nhãn "Giá cả cạnh tranh / Cam kết chính hãng / Đổi trả trong 7 ngày"). Khung lấy từ ảnh K1010 trên web (xoá phần sản phẩm). Người dùng yêu cầu "chỉnh sáng lên tí" giữa chừng → đã tăng sáng.
