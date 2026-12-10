@@ -164,6 +164,14 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Sửa menu cam "Phụ Tùng Theo Dòng Xe" cho giống ảnh demo bảng lớn (người dùng: "sao nó k giống ảnh") – ✅ XONG
+- **Nguyên nhân:** lần trước làm kiểu danh sách hãng + khung dòng xe bên phải (khác ảnh demo đã duyệt) mà không báo rõ.
+- **Làm:** rê vào mục → bảng lớn "CHỌN PHỤ TÙNG THEO XE" 4 cột × 2 hàng = **8 hãng đầu** (Toyota, Hyundai, Kia, Mazda, Ford, Mitsubishi, Honda, Chevrolet), mỗi hãng **5 dòng xe nhiều SP nhất**, số SP cạnh hãng/dòng xe (đếm thật: Toyota 282, Hyundai 257…), "Xem tất cả ›" dẫn trang hãng, dưới cùng "Không thấy xe của bạn? **Hãng khác (268 sản phẩm)**" (SP của 17 hãng còn lại), nhãn "MỚI" cạnh tên mục, nền cam nhạt khi rê.
+- **Menu mới:** thêm mục **ID 9096** "Hãng khác (268 sản phẩm)" (link `/danh-muc/phu-tung-theo-dong-xe/`, class `ht-hang-khac`) làm con cuối của mục 8680 – menu 71. Các hãng/dòng xe khác không đổi (vẫn 25 hãng / 176 dòng xe, thanh bên và menu điện thoại dùng bình thường).
+- **CSS:** thêm cuối CSS bổ sung 1 khối "kiểu bảng lớn" (chỉ máy tính ≥850px, đè kiểu cũ bằng `!important`; số SP viết cứng theo từng mục menu nên **khi thêm nhiều SP thì số không tự đổi**).
+- **Kiểm tra:** máy tính hiện đúng như ảnh demo (ảnh `screenshot-1796898520357-47.jpg`); khung 390 px menu Chuyên mục vẫn mở được danh sách 25 hãng.
+- **Khôi phục kiểu cũ:** xoá khối CSS "kiểu bảng lớn" ở cuối CSS bổ sung (kiểu cũ vẫn nằm phía trên) và xoá mục 9096.
+
 ### 10/12/2026 – Trang chủ "Phụ tùng theo hãng mới nhất": chia 7 hàng ngang theo loại hàng (người dùng: "Làm đi") – ✅ XONG
 - **Danh mục mới (sản phẩm):** gốc **"Phụ tùng theo loại hàng"** (ID 347) + 7 con: Má phanh 348 (417 SP), Guốc phanh 349 (91), Lọc gió điều hòa 350 (239), Lọc gió động cơ 351 (195), Lọc dầu 352 (159), Lọc dầu hộp số AT 353 (214), Lọc nhiên liệu 354 (195). Gán **1.510/1.510 SP** (mỗi SP đúng 1 loại, giữ nguyên danh mục hãng/dòng xe cũ, 0 lỗi; số đếm khớp). Phân loại theo tiền tố tên SP; file ID: `du-lieu-xe/loai_hang_ids_10-12-2026.json`.
 - **Trang chủ (page ID 20):** thay đúng 1 dòng `[ux_products … products="20" class="spmoinhat"]` bằng 7 khối: tiêu đề loại hàng (`[ux_html class="tieude_loai"]` – tên, số SP, nút **"Xem tất cả ›"** cỡ 17px dẫn tới danh mục loại hàng) + `[ux_products … ids="4 mã" class="spmoinhat"]`. Phần còn lại của trang giữ nguyên; nút "Xem thêm" cuối vẫn còn.
