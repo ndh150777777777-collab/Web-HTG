@@ -164,6 +164,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Trang chủ: hàng "MÁ PHANH" tự trượt 12 sản phẩm (người dùng: "làm thật hàng má phanh để trượt khoảng 10-14 sản phẩm") – ✅ XONG
+- **Làm:** trang chủ (page ID 20) – chỉ đổi khối `[ux_products …]` của hàng Má phanh từ `type="row" ids="4 mã"` sang `type="slider" slider_nav_style="simple" slider_nav_position="outside" auto_slide="3000" infinitive="true" ids="8563,8555,8059,8010,8009,8007,8006,8000,7987,7991,7983,7979" class="spmoinhat"` (12 SP, mã Asahi khác nhau, hiện 4 SP, 3 nhóm, tự đổi nhóm mỗi 3 giây, quay vòng). 6 hàng còn lại giữ nguyên (tĩnh, 4 SP). Bản trang trước khi sửa lưu ở `localStorage` tab quản trị khoá `ht_trang20_truoc_slider` (không còn sau khi xoá dữ liệu trình duyệt).
+- **Kiểm tra (đo bằng JS):** Flickity khởi tạo, 12 ô / 3 nhóm, trạng thái "playing", tự chuyển nhóm mỗi ~3 giây **không cần rê chuột**; rê chuột vào thì dừng tạm, bỏ ra chạy tiếp. Slider của Flatsome chỉ khởi tạo khi cuộn tới hàng đó. Mũi tên chỉ hiện khi rê chuột. **Lưu ý:** khách bấm mũi tên/kéo/vuốt thì tự chạy dừng hẳn (đặc tính Flickity) cho tới khi tải lại trang.
+- **Khôi phục:** trong *Trang → Trang chủ*, thay khối trên bằng `[ux_products type="row" show_cat="0" show_rating="0" show_price="0" show_add_to_cart="0" show_quick_view="0" ids="8563,8555,8059,8010" class="spmoinhat"]`.
+- **Chưa làm:** đo lại tốc độ trang trước/sau; chưa mở rộng cho hàng khác.
+
 ### 10/12/2026 – Sửa menu cam "Phụ Tùng Theo Dòng Xe" cho giống ảnh demo bảng lớn (người dùng: "sao nó k giống ảnh") – ✅ XONG
 - **Nguyên nhân:** lần trước làm kiểu danh sách hãng + khung dòng xe bên phải (khác ảnh demo đã duyệt) mà không báo rõ.
 - **Làm:** rê vào mục → bảng lớn "CHỌN PHỤ TÙNG THEO XE" 4 cột × 2 hàng = **8 hãng đầu** (Toyota, Hyundai, Kia, Mazda, Ford, Mitsubishi, Honda, Chevrolet), mỗi hãng **5 dòng xe nhiều SP nhất**, số SP cạnh hãng/dòng xe (đếm thật: Toyota 282, Hyundai 257…), "Xem tất cả ›" dẫn trang hãng, dưới cùng "Không thấy xe của bạn? **Hãng khác (268 sản phẩm)**" (SP của 17 hãng còn lại), nhãn "MỚI" cạnh tên mục, nền cam nhạt khi rê.
