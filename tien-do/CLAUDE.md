@@ -170,6 +170,10 @@ Dự án không có code để build hay chạy thử. Mọi thay đổi trên h
 - **Lọc nhiên liệu:** slug giữ năm như các trang cũ (VD `loc-nhien-lieu-ranger-2005-2010`); từ khoá Rank Math dạng `Lọc nhiên liệu,<Xe>`.
 - azfilter không có dữ liệu → hỏi người dùng (VD VF3: bỏ kích thước, không ghi năm, chỉ bảng nhỏ).
 - Tạo trang dạng **bản nháp**; người dùng xem rồi tự xuất bản. Xong: đặt Rank Math, điền ô ẩn `oem_khong_gach`; sau khi xuất bản thử ô tìm kiếm.
+- **Gán danh mục cho SP mới** (người dùng chốt 10/12/2026): mỗi SP mới phải thêm vào **2 nhóm danh mục** (giữ nguyên danh mục đã có, chỉ thêm):
+  - **Hãng > Dòng xe** (gốc "Phụ tùng theo dòng xe", ID 144; slug hãng `xe-<hãng>`, dòng xe `<hãng>-<dòng>`) – dùng cho thanh bên và menu cam. Không rõ hãng thì hỏi, không đoán.
+  - **Loại hàng** (gốc "Phụ tùng theo loại hàng", ID 347): Má phanh 348, Guốc phanh 349, Lọc gió điều hòa 350, Lọc gió động cơ 351, Lọc dầu 352 (gồm lọc dầu giấy), Lọc dầu hộp số AT 353, Lọc nhiên liệu 354 (gồm lọc xăng) – dùng cho nút "Xem tất cả" ở trang chủ.
+  - Trang chủ (page ID 20) có 7 hàng, mỗi hàng 4 SP **chọn tay, cố định** (mã Asahi khác nhau, mã trùng đẩy xuống); muốn đổi hàng thì sửa `ids=` trong khối `[ux_products … class="spmoinhat"]`. Danh sách hiện tại ở `plugin-hoathang/TIEN-DO.md` (mục 10/12/2026).
 
 ## 7. Các file trong dự án
 | File / thư mục | Dùng để |
