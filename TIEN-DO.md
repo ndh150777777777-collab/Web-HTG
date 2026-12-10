@@ -164,6 +164,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Thêm biểu tượng xe cho mục menu "Phụ Tùng Theo Dòng Xe" (người dùng: "Thêm biểu tượng") – ✅ XONG
+- **Làm:** 3 mục cũ dùng ảnh 20×20 px; mục mới dùng **biểu tượng SVG hình xe vẽ bằng CSS** (không tải ảnh lên thư viện), cùng cỡ 20 px, viền đen. Thêm cuối CSS bổ sung 2 khối: menu máy tính `li.menu-item-8680 > a.nav-top-link::before` và menu điện thoại `#main-menu li.menu-item-8680 > a::before`.
+- **Kiểm tra:** máy tính (rê vào nút cam) và khung 390 px (tab Chuyên mục) đều hiện biểu tượng cạnh chữ giống 3 mục cũ; CSS cũ còn nguyên. Chữ "Phụ Tùng Theo Dòng Xe" xuống 2 dòng trên máy tính (giống mục "Hệ Thống Lọc Asahi & Azumi").
+- **Đổi sang ảnh khác:** gỡ 2 khối CSS "Biểu tượng xe…" rồi gắn ảnh ở *Giao diện → Menu → mục đó → Icon* (nếu có), hoặc nhờ AI đổi hình.
+
 ### 10/12/2026 – Thanh bên trang Cửa hàng/danh mục: đổi ô chọn danh mục thành danh sách "THEO HÃNG XE" (người dùng: "Làm thanh bên đi") – ✅ XONG
 - **Làm:** (1) Tạo menu **"Thanh bên - Hãng xe"** (menu ID 346, slug `thanh-ben-hang-xe`): 25 hãng > 176 dòng xe (201 mục, sắp theo số SP giảm dần). (2) Thêm widget **Menu điều hướng `nav_menu-2`** (tiêu đề "THEO HÃNG XE") vào thanh bên **`shop-sidebar`**; chuyển widget cũ **`woocommerce_product_categories-3`** (ô chọn "Chọn danh mục") sang **`wp_inactive_widgets`** – không xoá. (3) Thêm cuối CSS bổ sung: trang đang xem tự mở hãng + tô sáng dòng xe (`#shop-sidebar .widget_nav_menu …`).
 - **Kiểm tra:** `/cua-hang/`: thanh bên hiện 25 hãng, bấm mũi tên mở dòng xe; `/danh-muc/phu-tung-theo-dong-xe/xe-toyota/toyota-vios/`: Toyota tự mở, Vios tô sáng, 24 SP. Điện thoại: thanh bên bị giao diện ẩn sẵn (như trước) → khách dùng menu ba gạch.
