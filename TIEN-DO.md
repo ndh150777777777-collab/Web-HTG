@@ -3,7 +3,7 @@
 > File này được **cập nhật và đẩy lên GitHub sau mỗi lần thao tác trên website**, để mọi người trong nhóm biết đã làm gì, làm tới đâu.
 > Nhật ký chi tiết dự án mã OEM: [`tien-do/tien-do-oem.md`](tien-do/tien-do-oem.md).
 
-**Cập nhật lần cuối:** 09/12/2026 (thêm bản nháp lọc gió động cơ Ertiga 1.4L 2012-2018 AFA-J9007 – ID 8676, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: thêm 2 bản nháp lọc gió điều hòa AFC-K3003: Sorento ID 8671 + Palisade ID 8672, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-C8013: MG HS ID 8669 + RX5 ID 8670, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: đồng bộ mô tả ngắn trang Focus 8653 theo mẫu; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
+**Cập nhật lần cuối:** 10/12/2026 (trang chủ: khối "Phụ tùng theo hãng mới nhất" tăng từ 8 lên 20 sản phẩm = 5 hàng, trang ID 20; trước đó 09/12: thêm bản nháp lọc gió động cơ Ertiga 1.4L 2012-2018 AFA-J9007 – ID 8676, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: thêm 2 bản nháp lọc gió điều hòa AFC-K3003: Sorento ID 8671 + Palisade ID 8672, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-C8013: MG HS ID 8669 + RX5 ID 8670, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: đồng bộ mô tả ngắn trang Focus 8653 theo mẫu; trước đó cùng ngày: thêm 2 bản nháp lọc gió động cơ AFA-U2209: Spark 2008-2015 ID 8664 + Matiz 3 ID 8665, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: sửa thân bài 8655 chỉ MG HS, 8659 RX5 đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: tách trang riêng RX5 AFC-C8012 – ID 8659 bản nháp, chờ xuất bản; trước đó cùng ngày: thêm bản nháp Lọc gió điều hòa MG HS, RX5 AFC-C8012 – ID 8655, người dùng xác nhận RX5 lắp được + không cần năm, chờ chèn ảnh + xuất bản; trước đó cùng ngày: thêm Lọc gió động cơ Focus 2015-2019 AFA-U755 – ID 8653, đã xuất bản + tìm kiếm đạt; trước đó cùng ngày: làm sáng + ghép khung Sahi 17 ảnh sản phẩm mới trong thư mục `tam`, chờ duyệt; trước đó 08/12: từ khoá Rank Math sửa nốt 32 SP)
 
 ## Tổng quan các dự án
 | # | Dự án | Trạng thái | Ghi chú |
@@ -163,6 +163,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ---
 
 ## Nhật ký thao tác trên website
+
+### 10/12/2026 – Trang chủ: khối "Phụ tùng theo hãng mới nhất" từ 2 hàng lên 5 hàng (8 → 20 sản phẩm) – ✅ XONG
+- **Yêu cầu:** người dùng muốn khối này hiện 5 hàng (đang 2 hàng × 4 sản phẩm); xem ảnh xem trước (dựng tạm trên trình duyệt, chưa lưu) rồi đồng ý.
+- **Làm gì:** trang chủ = **trang ID 20**; khối `[ux_products … class="spmoinhat"]` chưa khai báo số lượng nên dùng mặc định 8. Thêm đúng `products="20"` (giữ 4 cột). Lưu bằng REST `POST /wp-json/wp/v2/pages/20` (so nội dung cũ trước khi lưu, không dùng TinyMCE).
+- **Kiểm tra:** nội dung lưu = cũ + đúng 14 ký tự ` products="20"` (1604 → 1618); trang công khai có 20 sản phẩm (4 cột × 5 hàng), nút "Xem thêm" nằm dưới hàng 5, phần "Bài viết mới nhất" và danh mục hãng vẫn nguyên.
+- **Còn lại:** muốn trả về như cũ → xoá ` products="20"` ở khối này. Trên điện thoại (2 cột) sẽ thành 10 hàng – nếu thấy dài thì bàn lại. Chưa kiểm tra giao diện điện thoại thật.
 
 ### 09/12/2026 – Thêm bản nháp Lọc gió động cơ Ertiga 1.4L 2012-2018 | Asahi AFA-J9007 | 13780-74L00 (ID 8676) – ✅ HOÀN THÀNH (người dùng chèn ảnh + xuất bản 09/12)
 - **Yêu cầu:** "AFA-J9007 oem 13780-74L00 dành cho xe ERTIGA 1.4L 2012-2018".
