@@ -164,6 +164,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Gắn ảnh cho 202 danh mục hãng xe / dòng xe (người dùng báo trang hãng hiện khung ảnh trống) – ✅ XONG
+- **Lỗi:** trang hãng (VD `/danh-muc/phu-tung-theo-dong-xe/xe-toyota/`) hiện các ô dòng xe với ảnh xám mặc định vì 202 danh mục mới chưa có ảnh.
+- **Làm:** đặt ảnh đại diện cho 25 hãng + 176 dòng xe + danh mục cha = ảnh sản phẩm của **SP mới nhất (ID lớn nhất) thuộc nhóm đó** (REST `wc/v3/products/categories/<id>`, trường `image`). Không lỗi 202/202. Đã xem lại trang Toyota: ảnh hiện đủ.
+- **Lưu ý:** ảnh chỉ là ảnh sản phẩm minh hoạ (VD Camry có thể ra ảnh lọc xăng); muốn đổi ảnh từng dòng: *Sản phẩm → Danh mục → Sửa → Hình ảnh*. Tên dòng xe nằm đè giữa ảnh là kiểu ô danh mục sẵn của theme.
+
 ### 10/12/2026 – Chia sản phẩm theo Hãng xe > Dòng xe + mục menu "Phụ Tùng Theo Dòng Xe" – ✅ XONG (người dùng duyệt "Làm đi")
 - **Danh mục:** tạo 202 danh mục sản phẩm: cha **"Phụ tùng theo dòng xe"** (ID 144, slug `phu-tung-theo-dong-xe`) > 25 hãng (slug `xe-<hãng>`) > 176 dòng xe (slug `<hãng>-<dòng>`). Bảng ID lưu tạm trong trình duyệt (`localStorage ht_map`), dữ liệu gán: `du-lieu-xe/nhom_xe_10-12-2026.json`.
 - **Gán SP:** 1.495 SP được thêm danh mục hãng + dòng xe (22 SP xe ghép gán nhiều dòng); **giữ nguyên danh mục cũ** (Asahi/Azumi). Kiểm tra lại cả 1.495: thiếu danh mục mới 0, mất danh mục cũ 0, danh mục thừa 0, không SP nào đổi trạng thái; web vẫn đủ 1.510 SP xuất bản. Thử: Toyota 282, Vios 25, tổng 1.495; trang danh mục dòng xe hiện đúng SP (24 SP/trang).
