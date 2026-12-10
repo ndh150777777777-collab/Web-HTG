@@ -164,6 +164,10 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Người dùng quyết: KHÔNG cần sửa câu thứ 4 trang ID 3820 và KHÔNG cần quét thêm nhóm hàng khác
+- Câu "Mã OEM này được Toyota xác định là STRAINER ASSY, OIL … Corolla/Altis 2.0 … CVT K111/K112" ở cuối bài trang Matiz III (ID 3820) **giữ nguyên**, không đề xuất lại.
+- Không quét tiếp lỗi "chép nhầm thân bài" ở lọc gió / lọc dầu / nhóm khác trừ khi người dùng yêu cầu.
+
 ### 10/12/2026 – Quét 209 trang lọc dầu hộp số tìm lỗi "thân bài chép nhầm từ xe khác" như ID 3820 (CHỈ ĐỌC, không sửa) – ✅ không thấy trang nào khác
 - **Cách quét:** lấy 209 SP có "hộp số" trong tên (tất cả đã xuất bản); so thân bài / bảng thông số với tiêu đề: mã Asahi/Azumi, tên xe, mã OEM; tìm tên xe + năm của trang khác nằm trong thân bài.
 - **Kết quả:** không có trang nào mang mã Asahi hay tên xe của trang khác. Trường hợp duy nhất bị đánh dấu: ID 5874 Triton nhắc Pajero Sport 2006-2016 – đúng, vì bảng mã OEM ghi MR528836 của Pajero Sport. ~30 trang kiểu cũ (Azumi/Asahi ngắn) không ghi tên xe trong thân bài – đây là kiểu viết cũ, không phải lỗi.
