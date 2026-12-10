@@ -164,6 +164,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Thanh bên trang Cửa hàng/danh mục: đổi ô chọn danh mục thành danh sách "THEO HÃNG XE" (người dùng: "Làm thanh bên đi") – ✅ XONG
+- **Làm:** (1) Tạo menu **"Thanh bên - Hãng xe"** (menu ID 346, slug `thanh-ben-hang-xe`): 25 hãng > 176 dòng xe (201 mục, sắp theo số SP giảm dần). (2) Thêm widget **Menu điều hướng `nav_menu-2`** (tiêu đề "THEO HÃNG XE") vào thanh bên **`shop-sidebar`**; chuyển widget cũ **`woocommerce_product_categories-3`** (ô chọn "Chọn danh mục") sang **`wp_inactive_widgets`** – không xoá. (3) Thêm cuối CSS bổ sung: trang đang xem tự mở hãng + tô sáng dòng xe (`#shop-sidebar .widget_nav_menu …`).
+- **Kiểm tra:** `/cua-hang/`: thanh bên hiện 25 hãng, bấm mũi tên mở dòng xe; `/danh-muc/phu-tung-theo-dong-xe/xe-toyota/toyota-vios/`: Toyota tự mở, Vios tô sáng, 24 SP. Điện thoại: thanh bên bị giao diện ẩn sẵn (như trước) → khách dùng menu ba gạch.
+- **Khôi phục như cũ:** *Giao diện → Widget* → kéo khối "Danh mục sản phẩm" từ "Widget không dùng" về "Thanh bên cửa hàng", bỏ khối "THEO HÃNG XE".
+- **Lưu ý:** trang `/cua-hang/` giờ có thêm ô danh mục "Phụ tùng theo dòng xe" (1.495 SP) cạnh ô "Phụ tùng theo hãng" (hệ quả của danh mục mới). Thanh bên mới chưa hiện số SP từng dòng xe. Hàng nút lọc theo loại hàng trong ảnh demo **chưa làm**.
+
 ### 10/12/2026 – Sửa menu điện thoại "Phụ Tùng Theo Dòng Xe": chỉ liệt kê 25 hãng (người dùng đồng ý "Thêm") – ✅ XONG
 - **Làm:** thêm cuối *Tuỳ biến → CSS bổ sung* (không sửa dòng cũ) 2 dòng cho `#main-menu li.menu-item-8680`: ẩn danh sách dòng xe trong menu ba gạch điện thoại, chỉ còn 25 hãng; bấm hãng → trang hãng có ô dòng xe kèm ảnh. Menu trên máy tính (rê chuột) không đổi.
 - **Kiểm tra:** CSS đã có trên trang công khai, CSS cũ còn nguyên; xem lại trong khung 390 px: menu chỉ còn danh sách hãng (~1.400 px, trước ~7.450 px).
