@@ -164,6 +164,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Sửa menu điện thoại "Phụ Tùng Theo Dòng Xe": chỉ liệt kê 25 hãng (người dùng đồng ý "Thêm") – ✅ XONG
+- **Làm:** thêm cuối *Tuỳ biến → CSS bổ sung* (không sửa dòng cũ) 2 dòng cho `#main-menu li.menu-item-8680`: ẩn danh sách dòng xe trong menu ba gạch điện thoại, chỉ còn 25 hãng; bấm hãng → trang hãng có ô dòng xe kèm ảnh. Menu trên máy tính (rê chuột) không đổi.
+- **Kiểm tra:** CSS đã có trên trang công khai, CSS cũ còn nguyên; xem lại trong khung 390 px: menu chỉ còn danh sách hãng (~1.400 px, trước ~7.450 px).
+- **Gỡ lại:** xoá khối CSS "Menu điện thoại: mục Phụ Tùng Theo Dòng Xe" ở cuối CSS bổ sung.
+
 ### 10/12/2026 – Kiểm tra menu "Phụ Tùng Theo Dòng Xe" trên điện thoại (CHỈ ĐỌC, không sửa) – 🔍 phát hiện 1 lỗi, chờ người dùng đồng ý sửa
 - **Cách kiểm tra:** cửa sổ Chrome không thu nhỏ được → mở trang trong khung rộng 390 px (media query chạy đúng cỡ điện thoại).
 - **Kết quả:** (1) Mục menu mới **có** trong nút ba gạch → tab "CHUYÊN MỤC" → "Phụ Tùng Theo Dòng Xe". (2) **Lỗi:** bấm mở ra thì xổ **cả 25 hãng + toàn bộ dòng xe thành 1 danh sách dài ~7.450 px (~9 màn hình cuộn)**. (3) Trang dòng xe (VD Toyota Vios) trên điện thoại ổn: 2 cột, ảnh + tên đủ, 24 SP/trang.
