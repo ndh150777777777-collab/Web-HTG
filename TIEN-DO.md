@@ -164,6 +164,13 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Trang chủ: banner trượt đầu trang – 4 ảnh cùng khung, không cắt (người dùng: "làm đê x kiểm tra trên điện thoại") + chỉnh tốc độ 7 hàng sản phẩm 5 giây – ✅ XONG
+- **Nguyên nhân:** 4 ảnh banner (`moi-1.png` 1821×864, `z5824196293939…` 1280×542, `aa.png` 1875×817, `anh-m.jpg` 909×500) khác tỉ lệ → khung cao 385–501 px nhảy khi đổi ảnh. Banner nằm trong `.slider_homes` (UX Builder, `auto_slide` 6000).
+- **Làm:** thêm cuối CSS bổ sung khối "Banner trượt đầu trang chủ": `.slider_homes .flickity-slider > .img { height:auto; aspect-ratio:1821/864 }` + ảnh `object-fit:contain` nền trắng → mọi ảnh nằm trọn khung, không cắt chữ, dải trắng thừa ở mép (ảnh xem thử: `screenshot-1796901017652-66/67/68.jpg`). Không tải/đổi ảnh nào. Cách dự phòng nếu muốn đẹp hơn: làm lại 4 ảnh cùng tỉ lệ 1821×864 rồi thay trong UX Builder.
+- **Kiểm tra:** máy tính: cả 4 ảnh cao đúng 431 px; điện thoại (khung 390 px): cả 4 ảnh cao 177 px / rộng 374 px (khung đồng đều, tự co theo màn hình).
+- **Cũng trong lượt này:** tốc độ 7 hàng sản phẩm đổi **4,5 → 5 giây** (`auto_slide="5000"` ở page 20, người dùng yêu cầu). Khối "Bài viết mới nhất": mình từng đổi sang slider nhưng người dùng không cần → **đã trả về nguyên như cũ** (đoạn CSS "Mục 5 – 2 hàng" vẫn còn, không gỡ).
+- **Khôi phục:** xoá khối CSS "Banner trượt đầu trang chủ" ở cuối CSS bổ sung.
+
 ### 10/12/2026 – Trang chủ: hàng sản phẩm chỉ tự chạy khi đang hiện trên màn hình (người dùng: "làm đê") – ✅ XONG
 - **Làm:** thêm snippet **WPCode ID 9101** "Hoà Thắng – Hàng sản phẩm trang chủ chỉ chạy khi hiện trên màn hình" (loại JavaScript, vị trí **Site Wide Footer**, đang bật). Dùng `IntersectionObserver` (ngưỡng 40%): hàng `.spmoinhat.slider` vào màn hình → `playPlayer()`, ra khỏi → `pausePlayer()`. Không sửa trang/CSS nào khác.
 - **Kiểm tra (đo trên web thật):** mã có trong trang; đầu trang chưa hàng nào chạy; cuộn tới hàng 2 → hàng 1–3 "playing", vị trí đổi 0→2 trong 10 giây; cuộn xuống hàng 6–7 → hàng 1–3 chuyển "paused" và đứng yên (000→000), hàng 6–7 chạy (00→22).
