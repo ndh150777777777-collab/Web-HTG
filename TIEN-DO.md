@@ -164,6 +164,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Kiểm tra menu "Phụ Tùng Theo Dòng Xe" trên điện thoại (CHỈ ĐỌC, không sửa) – 🔍 phát hiện 1 lỗi, chờ người dùng đồng ý sửa
+- **Cách kiểm tra:** cửa sổ Chrome không thu nhỏ được → mở trang trong khung rộng 390 px (media query chạy đúng cỡ điện thoại).
+- **Kết quả:** (1) Mục menu mới **có** trong nút ba gạch → tab "CHUYÊN MỤC" → "Phụ Tùng Theo Dòng Xe". (2) **Lỗi:** bấm mở ra thì xổ **cả 25 hãng + toàn bộ dòng xe thành 1 danh sách dài ~7.450 px (~9 màn hình cuộn)**. (3) Trang dòng xe (VD Toyota Vios) trên điện thoại ổn: 2 cột, ảnh + tên đủ, 24 SP/trang.
+- **Đề xuất sửa (chưa làm, cần đồng ý):** thêm vào cuối CSS bổ sung 2 dòng cho `#main-menu li.menu-item-8680` – ẩn danh sách dòng xe trong menu điện thoại, chỉ liệt kê 25 hãng (~1.400 px); bấm hãng → trang hãng có các ô dòng xe kèm ảnh. Đã thử trong khung giả lập: đạt.
+- **Chưa kiểm tra:** thanh bên trang Cửa hàng, máy tính bảng, điện thoại thật.
+
 ### 10/12/2026 – Gắn ảnh cho 202 danh mục hãng xe / dòng xe (người dùng báo trang hãng hiện khung ảnh trống) – ✅ XONG
 - **Lỗi:** trang hãng (VD `/danh-muc/phu-tung-theo-dong-xe/xe-toyota/`) hiện các ô dòng xe với ảnh xám mặc định vì 202 danh mục mới chưa có ảnh.
 - **Làm:** đặt ảnh đại diện cho 25 hãng + 176 dòng xe + danh mục cha = ảnh sản phẩm của **SP mới nhất (ID lớn nhất) thuộc nhóm đó** (REST `wc/v3/products/categories/<id>`, trường `image`). Không lỗi 202/202. Đã xem lại trang Toyota: ảnh hiện đủ.
