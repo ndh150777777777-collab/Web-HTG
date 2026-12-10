@@ -164,6 +164,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Chia sản phẩm theo Hãng xe > Dòng xe: đã làm ảnh demo + chạy khô bảng gán – 🔍 chờ người dùng duyệt (CHƯA sửa web)
+- **Yêu cầu:** người dùng muốn chia sản phẩm theo dòng xe; xem 3 ảnh demo (thanh bên trang Cửa hàng; mục trong menu "Danh mục sản phẩm"; mục riêng) rồi chốt **"Làm thật"** với kiểu: **thêm mục thứ 4 "Phụ Tùng Theo Dòng Xe" trong menu cam "Danh mục sản phẩm"** (3 mục cũ giữ nguyên), bảng hãng xe → dòng xe mở ra bên phải.
+- **Hiện trạng web:** 1.510 SP chỉ nằm trong 1 danh mục "Phụ tùng theo hãng"; menu cam có 3 mục (Phụ Tùng Theo Hãng, Hệ Thống Phanh Asahi, Hệ Thống Lọc Asahi & Azumi, menu `#menu-danh-muc-san-pham`); trang Cửa hàng thanh bên chỉ có ô chọn danh mục.
+- **Chạy khô (chỉ tạo file, trong `du-lieu-xe/`):** `ds_san_pham_goc_10-12-2026.json` (bản gốc tên SP, Copy-First), `Gan_dong_xe_chay_kho_10-12-2026.csv` (từng SP → Hãng > Dòng xe, cột Duyệt/Kết quả), `Tong_hop_danh_muc_xe_10-12-2026.csv` (176 dòng xe, 25 hãng), `Chua_phan_hang_10-12-2026.csv` (15 SP chưa rõ hãng: 2S, Laser, QKR, X7, Rexton, Jolie, Fuso Canter). Gán theo tên xe trong tiêu đề bằng bảng quy tắc (script ở thư mục tạm); 1.495/1.510 SP có hãng; 22 SP xe ghép gán vào nhiều dòng xe. **Bảng hãng ↔ dòng xe do AI lập từ kiến thức chung, chưa có nguồn đối chiếu → người dùng duyệt.**
+- **Còn lại:** người dùng duyệt CSV → tạo danh mục (cha "Phụ tùng theo dòng xe" > hãng > dòng) → gán SP (REST `product`, `categories`, giữ danh mục cũ) → thêm mục menu thứ 4 + bảng mở ra (menu qua Giao diện → Menu, hoặc UX Builder/HTML + CSS) → kiểm tra PC + điện thoại. Cần hỏi: giữ/ẩn danh mục cũ trong danh sách; biểu tượng mục mới; hãng nào hiện trước.
+
 ### 10/12/2026 – Người dùng quyết: KHÔNG cần sửa câu thứ 4 trang ID 3820 và KHÔNG cần quét thêm nhóm hàng khác
 - Câu "Mã OEM này được Toyota xác định là STRAINER ASSY, OIL … Corolla/Altis 2.0 … CVT K111/K112" ở cuối bài trang Matiz III (ID 3820) **giữ nguyên**, không đề xuất lại.
 - Không quét tiếp lỗi "chép nhầm thân bài" ở lọc gió / lọc dầu / nhóm khác trừ khi người dùng yêu cầu.
