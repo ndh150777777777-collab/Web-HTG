@@ -164,6 +164,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Trang chủ (page ID 20): xoá "(N sản phẩm)" ở tiêu đề 7 hàng "Phụ tùng theo hãng mới nhất" – ✅ XONG
+- **Làm:** xoá 7 đoạn `<small>(N sản phẩm)</small>` trong khối `[ux_html class="tieude_loai"]` (417, 91, 239, 195, 159, 214, 195). Chỉ thay đúng 7 đoạn đó, không động phần khác. Bản sao trước khi sửa lưu ở localStorage tab: `ht_trang20_truoc_xoaso`.
+- **Kiểm tra:** nội dung lưu = nội dung cũ trừ 7 đoạn; trang công khai: 7 tiêu đề chỉ còn tên loại + "Xem tất cả ›" (ảnh `screenshot-1796901574661-71.jpg`).
+- **Hiện lại số:** thêm lại ` <small>(N sản phẩm)</small>` sau tên loại trong `<h3>` (số sẽ phải tự cập nhật).
+
 ### 10/12/2026 – Menu "Phụ Tùng Theo Dòng Xe": ẩn các số sản phẩm (người dùng: "xóa cái số sản phẩm đi") – ✅ XONG
 - **Làm:** thêm cuối CSS bổ sung khối "Ẩn số sản phẩm trong bảng menu" (đặt `content:none` cho số cạnh hãng và dòng xe, chỉ máy tính); đổi tên mục menu **9096** từ "Hãng khác (268 sản phẩm)" thành "Hãng khác". Các số viết cứng trước đó (khối "kiểu bảng lớn") vẫn nằm trong CSS nhưng bị khối mới ẩn.
 - **Kiểm tra:** rê vào mục trên máy tính: không còn số nào, còn "Xem tất cả ›" và "Hãng khác". Số "(417 sản phẩm)…" ở tiêu đề 7 hàng trang chủ **chưa xoá** (người dùng chưa nhắc).
