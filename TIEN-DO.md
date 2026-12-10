@@ -164,6 +164,15 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Trang chủ "Phụ tùng theo hãng mới nhất": chia 7 hàng ngang theo loại hàng (người dùng: "Làm đi") – ✅ XONG
+- **Danh mục mới (sản phẩm):** gốc **"Phụ tùng theo loại hàng"** (ID 347) + 7 con: Má phanh 348 (417 SP), Guốc phanh 349 (91), Lọc gió điều hòa 350 (239), Lọc gió động cơ 351 (195), Lọc dầu 352 (159), Lọc dầu hộp số AT 353 (214), Lọc nhiên liệu 354 (195). Gán **1.510/1.510 SP** (mỗi SP đúng 1 loại, giữ nguyên danh mục hãng/dòng xe cũ, 0 lỗi; số đếm khớp). Phân loại theo tiền tố tên SP; file ID: `du-lieu-xe/loai_hang_ids_10-12-2026.json`.
+- **Trang chủ (page ID 20):** thay đúng 1 dòng `[ux_products … products="20" class="spmoinhat"]` bằng 7 khối: tiêu đề loại hàng (`[ux_html class="tieude_loai"]` – tên, số SP, nút **"Xem tất cả ›"** cỡ 17px dẫn tới danh mục loại hàng) + `[ux_products … ids="4 mã" class="spmoinhat"]`. Phần còn lại của trang giữ nguyên; nút "Xem thêm" cuối vẫn còn.
+- **Chọn SP mỗi hàng (theo yêu cầu "mã trùng đẩy xuống"):** 4 SP mới nhất mà **mã Asahi khác nhau**. Danh sách cố định (ID): Má phanh 8563,8555,8059,8010 · Guốc phanh 8048,8045,7828,7821 · Gió điều hòa 8672,8659,8617,8611 · Gió động cơ 8676,8670,8665,8653 · Lọc dầu 7977,7969,7464,7458 · Hộp số AT 8630,8531,8526,7712 · Nhiên liệu 8620,8390,8387,8384. **Không tự cập nhật** khi có SP mới – muốn đổi thì nhờ AI chọn lại.
+- **CSS:** thêm cuối CSS bổ sung (`.tieude_loai`, `.tl-hang …`), có phần điện thoại.
+- **Kiểm tra:** máy tính hiện 7 hàng × 4 SP, link "Xem tất cả" đúng (trang Guốc phanh mở được, 24 SP/trang); khung 390 px hiện 2×2 mỗi loại.
+- **Khôi phục như cũ:** trong *Trang → Trang chủ*, xoá 7 khối mới và dán lại dòng cũ `[ux_products type="row" show_cat="0" show_rating="0" show_price="0" show_add_to_cart="0" show_quick_view="0" products="20" class="spmoinhat"]`. Hai bước cho SP mới: thêm vào danh mục loại hàng tương ứng (nên thêm vào CLAUDE.md 6.5 – chờ người dùng đồng ý).
+- **Lưu ý:** trang `/cua-hang/` có thêm ô danh mục "Phụ tùng theo loại hàng" (hệ quả danh mục mới). Tab trình duyệt từng tự nhảy trang giữa lúc chạy nền – đã chạy lại, không sót.
+
 ### 10/12/2026 – Thêm biểu tượng xe cho mục menu "Phụ Tùng Theo Dòng Xe" (người dùng: "Thêm biểu tượng") – ✅ XONG
 - **Làm:** 3 mục cũ dùng ảnh 20×20 px; mục mới dùng **biểu tượng SVG hình xe vẽ bằng CSS** (không tải ảnh lên thư viện), cùng cỡ 20 px, viền đen. Thêm cuối CSS bổ sung 2 khối: menu máy tính `li.menu-item-8680 > a.nav-top-link::before` và menu điện thoại `#main-menu li.menu-item-8680 > a::before`.
 - **Kiểm tra:** máy tính (rê vào nút cam) và khung 390 px (tab Chuyên mục) đều hiện biểu tượng cạnh chữ giống 3 mục cũ; CSS cũ còn nguyên. Chữ "Phụ Tùng Theo Dòng Xe" xuống 2 dòng trên máy tính (giống mục "Hệ Thống Lọc Asahi & Azumi").
