@@ -164,6 +164,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Quét 209 trang lọc dầu hộp số tìm lỗi "thân bài chép nhầm từ xe khác" như ID 3820 (CHỈ ĐỌC, không sửa) – ✅ không thấy trang nào khác
+- **Cách quét:** lấy 209 SP có "hộp số" trong tên (tất cả đã xuất bản); so thân bài / bảng thông số với tiêu đề: mã Asahi/Azumi, tên xe, mã OEM; tìm tên xe + năm của trang khác nằm trong thân bài.
+- **Kết quả:** không có trang nào mang mã Asahi hay tên xe của trang khác. Trường hợp duy nhất bị đánh dấu: ID 5874 Triton nhắc Pajero Sport 2006-2016 – đúng, vì bảng mã OEM ghi MR528836 của Pajero Sport. ~30 trang kiểu cũ (Azumi/Asahi ngắn) không ghi tên xe trong thân bài – đây là kiểu viết cũ, không phải lỗi.
+- **Giới hạn:** quét này chỉ bắt lỗi chép nhầm; không tra lại mã OEM với azfilter (đợt tra lại toàn bộ 1.500 SP đã làm 07/12). Chưa quét nhóm hàng khác (lọc gió, lọc dầu…).
+- **Còn treo:** câu thứ 4 trang ID 3820 (xem mục dưới) chờ người dùng duyệt.
+
 ### 10/12/2026 – Sửa trang Lọc dầu hộp số AT Matiz III 2010-2015 | Asahi AFT-U199K | 96567688 (ID 3820): thân bài chép nhầm từ trang Altis – ✅ XONG phần đã duyệt, 🔍 còn 1 câu chờ duyệt
 - **Yêu cầu:** người dùng báo trang sai OEM, OEM đúng 96567688.
 - **Phát hiện:** tiêu đề, mô tả ngắn, dòng đầu bảng mã OEM đúng; nhưng thân bài + bảng thông số ghi **Altis 2008-2014 / AFT-J090 / 35330-0W090 / K111-K112 CVT** (~35 chỗ), bảng OEM có dòng `TOYOTA | CVT-I K112` (tên hộp số, không phải mã), ô ẩn `oem_khong_gach` lẫn mã Altis.
