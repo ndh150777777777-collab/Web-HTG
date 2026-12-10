@@ -164,6 +164,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 10/12/2026 – Menu "Phụ Tùng Theo Dòng Xe": ẩn các số sản phẩm (người dùng: "xóa cái số sản phẩm đi") – ✅ XONG
+- **Làm:** thêm cuối CSS bổ sung khối "Ẩn số sản phẩm trong bảng menu" (đặt `content:none` cho số cạnh hãng và dòng xe, chỉ máy tính); đổi tên mục menu **9096** từ "Hãng khác (268 sản phẩm)" thành "Hãng khác". Các số viết cứng trước đó (khối "kiểu bảng lớn") vẫn nằm trong CSS nhưng bị khối mới ẩn.
+- **Kiểm tra:** rê vào mục trên máy tính: không còn số nào, còn "Xem tất cả ›" và "Hãng khác". Số "(417 sản phẩm)…" ở tiêu đề 7 hàng trang chủ **chưa xoá** (người dùng chưa nhắc).
+- **Hiện lại số:** xoá khối "Ẩn số sản phẩm trong bảng menu" và đổi lại tên mục 9096.
+
 ### 10/12/2026 – Trang chủ: banner trượt đầu trang – 4 ảnh cùng khung, không cắt (người dùng: "làm đê x kiểm tra trên điện thoại") + chỉnh tốc độ 7 hàng sản phẩm 5 giây – ✅ XONG
 - **Nguyên nhân:** 4 ảnh banner (`moi-1.png` 1821×864, `z5824196293939…` 1280×542, `aa.png` 1875×817, `anh-m.jpg` 909×500) khác tỉ lệ → khung cao 385–501 px nhảy khi đổi ảnh. Banner nằm trong `.slider_homes` (UX Builder, `auto_slide` 6000).
 - **Làm:** thêm cuối CSS bổ sung khối "Banner trượt đầu trang chủ": `.slider_homes .flickity-slider > .img { height:auto; aspect-ratio:1821/864 }` + ảnh `object-fit:contain` nền trắng → mọi ảnh nằm trọn khung, không cắt chữ, dải trắng thừa ở mép (ảnh xem thử: `screenshot-1796901017652-66/67/68.jpg`). Không tải/đổi ảnh nào. Cách dự phòng nếu muốn đẹp hơn: làm lại 4 ảnh cùng tỉ lệ 1821×864 rồi thay trong UX Builder.
