@@ -165,6 +165,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 15/12/2026 – Trang chủ: thêm má phanh sau MG HS AB-C8031 (ID 9111) vào hàng "MÁ PHANH", vị trí thứ 2 sau AB-E600 – ✅ XONG
+- **Làm:** page ID 20, chỉ đổi `ids=` khối Má phanh: thêm `9111` sau `9110`, bỏ SP cuối `7983` (giữ 12 SP). Mới: `9110,9111,8563,8555,8059,8010,8009,8007,8006,8000,7987,7991`. Đổi lại chuỗi ids thì trùng bản cũ 100%. SP 9111 đã xuất bản + có ảnh (người dùng đã làm).
+- **Kiểm tra:** trang chủ thật hiện AB-E600, AB-C8031, AB-C209, AB-C208 đứng đầu hàng.
+- **Khôi phục:** `localStorage` khoá `ht_trang20_truoc_C8031`, hoặc đổi `ids=` về chuỗi của mục bên dưới (9110 … 7983).
+
 ### 15/12/2026 – Trang chủ: đưa má phanh Peugeot 5008 AB-E600 (ID 9110) lên đầu hàng "MÁ PHANH" – ✅ XONG
 - **Làm:** page ID 20, chỉ đổi `ids=` của khối Má phanh: thêm `9110` lên đầu, bỏ SP cuối `7979` để giữ 12 SP (3 nhóm × 4). Mới: `9110,8563,8555,8059,8010,8009,8007,8006,8000,7987,7991,7983`. 6 hàng còn lại và phần khác của trang không đổi (so sau khi lưu: đổi lại chuỗi ids thì trùng bản cũ 100%).
 - **Kiểm tra:** SP 9110 đã xuất bản + có ảnh; trang chủ thật hiện AB-E600 ở vị trí đầu hàng Má phanh.
