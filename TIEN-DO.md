@@ -165,6 +165,10 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 15/12/2026 – Thử ô tìm kiếm cho AB-E600 (9110) + AB-C8031 (9111) – ✅ ĐẠT (chỉ đọc, không sửa gì)
+- **Ivory Search (form 2644, khách chưa cần đăng nhập):** `AB-E600`, `ABE600`, `10104080`, `101 040 80` → ra đúng AB-E600; `AB-C8031`, `ABC8031`, `D30062MHP`, `PN6031` → ra đúng AB-C8031; `10172328`, `10332331` → ra AB-C8031 + AB-C211 (trang 3489, vì bảng mã của AB-C211 cũng có 2 mã này – đúng, không phải lỗi).
+- **Tệp tìm nhanh `hoathang-tim-kiem.js` (WPCode 8623):** đã có đủ `AB-E600`, `ABE600`, `10104080`, `AB-C8031`, `ABC8031`, `10172328`, `10332331`, `3502203BGW01A`, `D30062MHP`, `PN6031`.
+
 ### 15/12/2026 – Trang chủ: thêm má phanh sau MG HS AB-C8031 (ID 9111) vào hàng "MÁ PHANH", vị trí thứ 2 sau AB-E600 – ✅ XONG
 - **Làm:** page ID 20, chỉ đổi `ids=` khối Má phanh: thêm `9111` sau `9110`, bỏ SP cuối `7983` (giữ 12 SP). Mới: `9110,9111,8563,8555,8059,8010,8009,8007,8006,8000,7987,7991`. Đổi lại chuỗi ids thì trùng bản cũ 100%. SP 9111 đã xuất bản + có ảnh (người dùng đã làm).
 - **Kiểm tra:** trang chủ thật hiện AB-E600, AB-C8031, AB-C209, AB-C208 đứng đầu hàng.
