@@ -165,6 +165,12 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 15/12/2026 – Đối chiếu mã trùng giữa AB-C8031 (9111) và AB-C211 (3489) với sbparts.jp – ✅ XONG (chỉ đọc, không sửa gì)
+- **Mã trùng:** chỉ `10172328`, `10332331`; ở 3489 nằm trong **mô tả ngắn** (câu "nhóm má phanh sau của MG HS được liệt kê với OEM 10172328/10332331 … cần đối chiếu VIN"), **không nằm trong Bảng mã OEM**.
+- **Bảng mã OEM 3489 khớp 100% sbparts BP52042** (10489774): BAOJUN 10445528 · 23947912, GM 23761250 · 23947864 · 23623697, KASHIYAMA D11533MH, MG 10489774 · 10634449, NiBK PN52018, FMSI D2265-9505 → không lẫn mã của AB-C8031.
+- **2 sản phẩm khác nhau cùng đời xe:** BP52042 (AB-C211) 117,1×48,7×14,6 mm, lắp Captiva, MG HS 09.2018~ (1.5L, 2.0L), MG ZS, ZS EV; BP80031 (AB-C8031, 10172328) 106×48,5×16 mm, lắp MG HS 09.2018~ (1.5L, 2.0L), GS, RX5, Mocca. sbparts không ghi phiên bản nào là EPB (dấu "(EPB)" trong tên 3489 không xác nhận được từ nguồn).
+- **Kết luận:** không có mã sai; không sửa. Khách MG HS có 2 lựa chọn phải đối chiếu kích thước/VIN – đã có câu cảnh báo ở 3489, trang 9111 chưa có câu tương tự (chờ người dùng quyết có thêm không).
+
 ### 15/12/2026 – Thử ô tìm kiếm cho AB-E600 (9110) + AB-C8031 (9111) – ✅ ĐẠT (chỉ đọc, không sửa gì)
 - **Ivory Search (form 2644, khách chưa cần đăng nhập):** `AB-E600`, `ABE600`, `10104080`, `101 040 80` → ra đúng AB-E600; `AB-C8031`, `ABC8031`, `D30062MHP`, `PN6031` → ra đúng AB-C8031; `10172328`, `10332331` → ra AB-C8031 + AB-C211 (trang 3489, vì bảng mã của AB-C211 cũng có 2 mã này – đúng, không phải lỗi).
 - **Tệp tìm nhanh `hoathang-tim-kiem.js` (WPCode 8623):** đã có đủ `AB-E600`, `ABE600`, `10104080`, `AB-C8031`, `ABC8031`, `10172328`, `10332331`, `3502203BGW01A`, `D30062MHP`, `PN6031`.
