@@ -165,6 +165,11 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 15/12/2026 – Trang chủ: đưa má phanh Peugeot 5008 AB-E600 (ID 9110) lên đầu hàng "MÁ PHANH" – ✅ XONG
+- **Làm:** page ID 20, chỉ đổi `ids=` của khối Má phanh: thêm `9110` lên đầu, bỏ SP cuối `7979` để giữ 12 SP (3 nhóm × 4). Mới: `9110,8563,8555,8059,8010,8009,8007,8006,8000,7987,7991,7983`. 6 hàng còn lại và phần khác của trang không đổi (so sau khi lưu: đổi lại chuỗi ids thì trùng bản cũ 100%).
+- **Kiểm tra:** SP 9110 đã xuất bản + có ảnh; trang chủ thật hiện AB-E600 ở vị trí đầu hàng Má phanh.
+- **Khôi phục:** bản trang cũ ở `localStorage` khoá `ht_trang20_truoc_E600` (tab quản trị); hoặc đổi `ids=` về `8563,8555,8059,8010,8009,8007,8006,8000,7987,7991,7983,7979`.
+
 ### 15/12/2026 – Thêm 2 sản phẩm má phanh mới (bản nháp): Peugeot 5008 AB-E600 (ID 9110) + MG HS AB-C8031 (ID 9111) – ✅ XONG, chờ người dùng chèn ảnh + xuất bản
 - **Người dùng đưa:** (1) AB-E600, OEM `101 040 80`, má phanh trước Peugeot 5008, bản rộng 180 mm (không nói năm); (2) AB-C8031, OEM `10172328`, má phanh sau MG (SAIC) HS 2020-. Người dùng chốt "làm đi, đừng hỏi, cứ như thông tin tôi ghi".
 - **Tra nguồn (sbparts.jp):** `10172328` = má phanh trục sau (sbparts BP80031, FMSI D2112-9346), xe MG HS **từ 09/2018** (1.5L + 2.0L), còn lắp MG GS, Roewe RX5, WEY Mocca → năm "2020-" là theo người dùng (khác sbparts 2018). Mã chéo: MG 10332331, GREAT WALL 3502203BGW01A, KASHIYAMA D30062MHP, NiBK PN6031. **`101 040 80` và `AB-E600` sbparts báo "No Data Found"** → không xác nhận được xe/năm, ghi đúng như người dùng đưa. Web trước đó chưa có 2 mã này (AB-C211 ID 3489 chỉ chứa 10172328 trong bảng; AB-E601 ID 3940 là Peugeot 5008 2017-2023, OEM 16 369 254 80).
