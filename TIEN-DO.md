@@ -166,7 +166,7 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 ## Nhật ký thao tác trên website
 
 ### 25/12/2026 – Tải ảnh 8 mã lọc về máy (chỉ đọc web)
-- Tải 16 ảnh (J3005, J001, J504, U201, V331, K1010, U519, U520 – mỗi mã 2) vào thư mục Downloads/Anh-loc-hoathang_25-12-2026. K1010 lấy lọc gió động cơ. Không sửa web.
+- Tải 16 ảnh (J3005, J001, J504, U201, V331, K1010, U519, U520 – mỗi mã 2) vào thư mục Downloads/Anh-loc-hoathang_25-12-2026. K1010 lấy lọc gió động cơ. Không sửa web. Thêm 4 ảnh má phanh AB-C208 (ID 8555) + AB-C209 (ID 8563) vào cùng thư mục.
 - Cần người dùng xem: trang 8526 (AFT-U519) có ảnh 1-1.png là lọc màu bạc, trông khác cái lọc ở 2 ảnh còn lại.
 
 ### 25/12/2026 – Cập nhật mã OEM toàn bộ
