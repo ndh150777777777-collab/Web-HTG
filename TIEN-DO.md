@@ -165,6 +165,35 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 25/12/2026 – Cập nhật mã OEM toàn bộ
+- 25/12/2026 – Tra lại TOÀN BỘ 1.501 SP (azfilter + sbparts): 1.414 đủ; thêm 28 mã vào 22 trang (1138, 1175, 1213, 1884, 1990, 2116, 2121, 2521, 2527, 2528, 2772, 3564, 3579, 3658, 3663, 4007, 5593, 6783–6785, 8671, 8672); lưu, ô ẩn, trang công khai đạt 22/22. 56 trang nguồn không có dữ liệu, 8 trang chưa tra được (VF6, VF7…), 6225 treo cũ. Trang 4007 có 1 dòng bảng thiếu ô từ trước. File Cap_nhat_OEM_toan_bo_25-12-2026_chay_kho.csv.
+
+### 25/12/2026 – Thêm ảnh trang Chính sách bảo mật; việc còn treo
+- Bài 8152: thêm ảnh tự vẽ (media ID 9138), đặt làm ảnh đại diện; trang công khai hiện đúng.
+- Còn treo: "Đổi trả trong 07 ngày" ở khung SP; mất hoá đơn (8162 và 1111 chưa khớp); công ty xác nhận biện pháp bảo mật, in quy trình khiếu nại, nhãn hộp ghi Trung Quốc; thuế GTGT từ 01/01/2027; ảnh cho 4 trang chính sách còn lại.
+
+### 25/12/2026 – Sửa Điều khoản (8162) và Đổi trả (8163): đặt hàng qua Zalo
+- 8162: đặt hàng qua Zalo/điện thoại, web chỉ giới thiệu; GIỮ NGUYÊN đoạn khuyến mãi khách lẻ, mục Phiếu mua hàng, Phiếu quà tặng (lỡ xoá, đã khôi phục theo yêu cầu người dùng); "kho hàng trên toàn quốc" → "kho hàng của công ty".
+- 8163: "các cửa hàng trên toàn quốc" → công ty, qua Zalo/điện thoại/trực tiếp.
+- Người dùng bỏ qua: ghi ngày áp dụng ở các trang chính sách, câu huỷ đơn khi khách đã trả tiền.
+
+### 25/12/2026 – Đăng trang quy trình khiếu nại (bài ID 9132)
+- /quy-trinh-giai-quyet-khieu-nai/ + liên kết "Quy trình khiếu nại" trong cột chính sách chân trang (khối ID 260).
+- Người dùng cho biết công ty KHÔNG bán lẻ → không làm chính sách cho người tiêu dùng dễ bị tổn thương. Web còn câu mời khách lẻ đặt hàng (VD SP 1167) – chưa sửa.
+
+### 25/12/2026 – Đăng chính sách bảo mật mới (bài ID 8152)
+- Viết lại toàn bộ, áp dụng từ 25/12/2026, lưu thông tin 24 tháng. Mục "Biện pháp bảo vệ thông tin" lúc đầu bỏ, sau đó người dùng yêu cầu bổ sung lại (mục 6) – cần công ty xác nhận các biện pháp ghi trong bài là đang làm thật.
+- Trang công khai kiểm tra đạt. Bản cũ xem ở Bản xem lại của bài.
+
+### 25/12/2026 – Sửa câu dễ hiểu nhầm hàng sản xuất tại Nhật (giữ "thương hiệu đến từ Nhật Bản")
+- Sửa 24 SP (thân bài + mô tả ngắn): 2664, 4373, 4396, 5593, 5789, 5834, 5839, 5897, 5997, 6130, 6151, 6314, 6481, 6565, 6645, 6750, 6756, 6813, 6828, 7660, 7939, 7983, 7987, 8105. Đọc lại 24/24 đạt.
+- Bản cũ: du-lieu-seo/Ban_cu_truoc_sua_Nhat_Ban_25-12-2026.json.
+
+### 25/12/2026 – Thêm xuất xứ "Made in China" cho mọi sản phẩm (người dùng xác nhận tất cả Trung Quốc)
+- Thêm dòng "Xuất xứ: Trung Quốc (Made in China)" vào khung chung trang sản phẩm (UX Block "Chi tiết sản phẩm" ID 50, sau các tab mô tả). Gỡ: xóa khối ux_html có class "xuat-xu".
+- Sửa câu mâu thuẫn 11 SP: 4302, 4310, 4313–4317, 4320, 4321 (bỏ "xuất xứ" khỏi câu "chưa có dữ liệu xác nhận"); 5789 ("Sản xuất tại Nhật Bản" → "Xuất xứ Trung Quốc"); 2664 (ô Xuất xứ "Thương hiệu Asahi – Nhật Bản" → "Trung Quốc (Made in China)").
+- Kiểm tra trang công khai 14 SP: có dòng xuất xứ, không còn câu mâu thuẫn. Các câu "thương hiệu Asahi – Nhật Bản" giữ nguyên.
+
 ### 25/12/2026 – Đổi số bảo hành 0865 529 186 → 0865 359 186 (người dùng xác nhận)
 - Đã sửa: chân trang (khối "Footer 2" ID 260), đổi trả ID 8163, điều khoản ID 8162. Kiểm tra: trang chủ và Liên hệ không còn số cũ.
 - Xuất xứ "Made in China": mới CHẠY KHÔ (du-lieu-seo/Xuat_xu_chay_kho_25-12-2026.csv), chờ duyệt, chưa sửa sản phẩm nào.
