@@ -165,6 +165,10 @@ Làm lần lượt; xong mục nào ghi **"ĐÃ XONG"** cạnh mục đó.
 
 ## Nhật ký thao tác trên website
 
+### 25/12/2026 – Đổi số bảo hành 0865 529 186 → 0865 359 186 (người dùng xác nhận)
+- Đã sửa: chân trang (khối "Footer 2" ID 260), đổi trả ID 8163, điều khoản ID 8162. Kiểm tra: trang chủ và Liên hệ không còn số cũ.
+- Xuất xứ "Made in China": mới CHẠY KHÔ (du-lieu-seo/Xuat_xu_chay_kho_25-12-2026.csv), chờ duyệt, chưa sửa sản phẩm nào.
+
 ### 25/12/2026 – Sửa trang chính sách theo Nghị định 444/2026 (hiệu lực 01/02/2027)
 - Đã sửa 5 trang (đã lưu, đọc lại + trang công khai đạt): đổi trả ID 8163 (bỏ tên "Sedan Việt", sửa "Trung chăm sóc"); điều khoản ID 8162 (quyền từ chối đơn, thay đổi thông tin không áp dụng đơn đã xác nhận, sau khi ký nhận, mất hóa đơn, 3 lỗi chính tả); vận chuyển ID 8156 (bỏ đoạn giao hàng không kèm chứng từ); bảo hành ID 1111 (4 lỗi chính tả); SP ID 1167 (bảo hành 3–12 tháng → 12 tháng, bỏ "07 ngày" trong thân bài).
 - Bản cũ: xem Bản xem lại (Revisions) của bài viết; câu cũ SP 1167: "hỗ trợ đổi trả trong vòng 07 ngày và bảo hành từ 3 đến 12 tháng nếu sản phẩm lỗi do nhà sản xuất."
